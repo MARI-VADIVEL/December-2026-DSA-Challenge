@@ -1,0 +1,16 @@
+problem_id,title,difficulty,topics,evidence,scope
+704,Binary Search,Easy,Binary Search,Public LeetCode profile Recent AC,Partial baseline
+125,Valid Palindrome,Easy,String; Two Pointers,Public LeetCode profile Recent AC,Partial baseline
+1201,Ugly Number III,Medium,Binary Search; Math,Public LeetCode profile Recent AC,Partial baseline
+268,Missing Number,Easy,Array; Bit Manipulation,Public LeetCode profile Recent AC,Partial baseline
+724,Find Pivot Index,Easy,Array; Prefix Sum,Public LeetCode profile Recent AC,Partial baseline
+3202,Find the Maximum Length of Valid Subsequence II,Medium,Array; Dynamic Programming,Public LeetCode profile Recent AC,Partial baseline
+20,Valid Parentheses,Easy,String; Stack,Public LeetCode profile Recent AC,Partial baseline
+,Minimum Operations to Sort a Permutation,,,Public LeetCode profile Recent AC,Partial baseline
+1,Two Sum,Easy,Array; Hash Table,Public LeetCode profile Recent AC,Partial baseline
+,Minimum Operations to Sort a String,,,Public LeetCode profile Recent AC,Partial baseline
+1569,Number of Ways to Reorder Array to Get Same BST,Hard,Binary Search Tree; Combinatorics,Public LeetCode profile Recent AC,Partial baseline
+25,Reverse Nodes in k-Group,Hard,Linked List; Recursion,Public LeetCode profile Recent AC,Partial baseline
+2916,Subarrays Distinct Element Sum of Squares II,Hard,Array; Segment Tree,Public LeetCode profile Recent AC,Partial baseline
+2913,Subarrays Distinct Element Sum of Squares I,Easy,Array; Hash Table,Public LeetCode profile Recent AC,Partial baseline
+1089,Duplicate Zeros,Easy,Array; Two Pointers,Public LeetCode profile Recent AC,Partial baseline

@@ -1,0 +1,8 @@
+# Session workflow
+
+1. Sign in to LeetCode and open [Problems](https://leetcode.com/problemset/). Filter Status to Solved, clear other filters and copy all pages or provide a CSV with one row per unique accepted problem. IDs or titles are enough. A complete list should reconcile with the profile count measured at export. Omit account credentials, cookies and tokens.
+2. If a complete list is impractical, confirm the signed-in status on individual candidates. Exclude each previously accepted ID and every previously assigned ID. Keep previously attempted candidates distinct from never-started candidates when choosing fresh problems.
+3. Publish seven eligible assignments and progressive hints. Provide separated reference notes with example, brute force when useful, optimal Java 17 code, dry run, complexity, edge cases, mistakes and interview explanation.
+4. Record user-reported or platform-verified verdict, code provenance, study minutes, attempts, hint stage, confidence and revision needs. Use verdict evidence such as a submission link or explicit user confirmation. Label generated code AI-assisted reference. Keep user-supplied accepted code as the primary solution when available.
+5. Commit useful changes on the dedicated repository only. Aim for four useful changes per problem (overview, solution, explanation and tests) plus daily notes and index/tracker updates. Verify actual commit history and record the real number. Reuse the same assignment IDs if a session is rerun.
+6. Close each session with assigned/completed/accepted/pending, difficulty mix, study time, verified commits, lessons, weak areas, next focus and distinct accepted IDs divided by 210. Assess performance after days 7, 14, 21 and 28. Give a final review after day 30.
