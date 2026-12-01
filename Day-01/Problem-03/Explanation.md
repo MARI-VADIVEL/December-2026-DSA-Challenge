@@ -23,3 +23,14 @@ Three membership tests capture all reasons a candidate can fail. A singleton can
 ## Common mistake
 
 A set alone loses duplicate counts.
+
+## Trace exercise
+
+For [1,2,5,5,8], compute all counts before checking the rows.
+
+| value | frequency | neighbors present | emit |
+|---|---|---|---|
+| 1 | 1 | 2 | no |
+| 2 | 1 | 1 | no |
+| 5 | 2 | none | no |
+| 8 | 1 | none | yes |
