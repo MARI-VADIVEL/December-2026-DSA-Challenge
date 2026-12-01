@@ -23,3 +23,13 @@ When you see x, check for -x among earlier values.
 </details>
 
 After your attempt: [Explanation](Explanation.md) · [Java reference](Solution.java) · [Tests](TestCases.md)
+
+## Interview follow-up
+
+If the input is sorted and cannot be modified, can you remove the hash set?
+
+<details><summary>Check your reasoning</summary>
+
+Use left and right indices. A negative sum needs a larger left value; a positive sum needs a smaller right value. The first zero sum has the largest feasible magnitude because the array bounds move inward.
+
+</details>
