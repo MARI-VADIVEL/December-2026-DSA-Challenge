@@ -23,3 +23,13 @@ Check the frequency of x and presence of both neighbors.
 </details>
 
 After your attempt: [Explanation](Explanation.md) · [Java reference](Solution.java) · [Tests](TestCases.md)
+
+## Interview follow-up
+
+Which input makes a presence-only set incorrectly report a lonely value?
+
+<details><summary>Check your reasoning</summary>
+
+[4,4,9]. A set contains 4 and neither neighbor; it misses the second 4. Counts eliminate both copies, leaving 9.
+
+</details>
