@@ -1,0 +1,25 @@
+# 2150. Find All Lonely Numbers in the Array
+
+[Open on LeetCode](https://leetcode.com/problems/find-all-lonely-numbers-in-the-array/) · Medium · 30 minutes
+
+**Pattern** · Frequency and neighbor lookups
+
+Return values that occur once and have neither adjacent integer present. Any result order is valid.
+
+**Input limits** · 1–100000 entries; values range from 0 to 1000000.
+
+**Example** · `[4, 7, 7, 9, 10, 0] → [4, 0]`
+
+<details><summary>Hint 1</summary>
+
+What disqualifies a value besides duplicates?
+
+</details>
+
+<details><summary>Hint 2</summary>
+
+Check the frequency of x and presence of both neighbors.
+
+</details>
+
+After your attempt: [Explanation](Explanation.md) · [Java reference](Solution.java) · [Tests](TestCases.md)

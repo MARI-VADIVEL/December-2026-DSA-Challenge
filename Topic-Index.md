@@ -30,3 +30,13 @@
 - [Mixed interview set A](Day-28/README.md)
 - [Mixed interview set B](Day-29/README.md)
 - [Final interview set](Day-30/README.md)
+
+## Day 01 patterns
+
+- Unmatched values · [2341. Maximum Number of Pairs in Array](Day-01/Problem-01/README.md)
+- Opposite-value lookup · [2441. Largest Positive Integer That Exists With Its Negative](Day-01/Problem-02/README.md)
+- Frequency and neighbor lookups · [2150. Find All Lonely Numbers in the Array](Day-01/Problem-03/README.md)
+- Hash buckets by required size · [1282. Group the People Given the Group Size They Belong To](Day-01/Problem-04/README.md)
+- Count pairs by an invariant · [2364. Count Number of Bad Pairs](Day-01/Problem-05/README.md)
+- Two coordinated hash maps · [3160. Find the Number of Distinct Colors Among the Balls](Day-01/Problem-06/README.md)
+- Suffix sets and ordered counting · [2306. Naming a Company](Day-01/Problem-07/README.md)
