@@ -23,3 +23,15 @@ Each ID enters exactly one size-compatible bucket; the validity guarantee ensure
 ## Common mistake
 
 Clearing a list after adding it to the result also clears the stored group.
+
+## Trace exercise
+
+The second size-2 group must own a different list.
+
+| ID | requested size | group emitted |
+|---|---|---|
+| 0 | 2 | none |
+| 1 | 2 | [0,1] |
+| 2 | 1 | [2] |
+| 3 | 2 | none |
+| 4 | 2 | [3,4] |
