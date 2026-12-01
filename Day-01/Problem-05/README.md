@@ -23,3 +23,13 @@ How many earlier keys differ from the current key?
 </details>
 
 After your attempt: [Explanation](Explanation.md) · [Java reference](Solution.java) · [Tests](TestCases.md)
+
+## Interview follow-up
+
+Can independently processed chunks be combined?
+
+<details><summary>Check your reasoning</summary>
+
+Use global indices for the keys in both chunks. Cross-chunk good pairs are the sum of leftCount[key] times rightCount[key]. Subtract this from leftLength times rightLength and add the two internal bad counts. Use long products.
+
+</details>
