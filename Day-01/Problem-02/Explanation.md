@@ -23,3 +23,14 @@ The second arrival detects the pair in either order; the running maximum handles
 ## Common mistake
 
 Use the absolute value when updating the maximum.
+
+## Trace exercise
+
+The larger match arrives with a negative sign.
+
+| value | opposite seen earlier | best |
+|---|---|---|
+| 6 | no | -1 |
+| -2 | no | -1 |
+| 2 | yes | 2 |
+| -6 | yes | 6 |
