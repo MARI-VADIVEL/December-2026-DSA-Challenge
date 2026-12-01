@@ -23,3 +23,13 @@ Track whether each value has one unmatched copy.
 </details>
 
 After your attempt: [Explanation](Explanation.md) · [Java reference](Solution.java) · [Tests](TestCases.md)
+
+## Interview follow-up
+
+Can a streaming implementation return the answer without storing the entire array?
+
+<details><summary>Check your reasoning</summary>
+
+Yes. Track a parity flag per value and a count of completed pairs. Each new value changes just one flag. Stream length minus twice the completed pairs gives the leftovers.
+
+</details>
