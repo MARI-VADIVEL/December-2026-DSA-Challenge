@@ -23,3 +23,13 @@ Keep one unfinished group for each requested size.
 </details>
 
 After your attempt: [Explanation](Explanation.md) · [Java reference](Solution.java) · [Tests](TestCases.md)
+
+## Interview follow-up
+
+What changes if the input may be invalid?
+
+<details><summary>Check your reasoning</summary>
+
+Reject a size outside 1..n before grouping. After processing, a nonempty pending bucket proves that its size class could not be partitioned.
+
+</details>
