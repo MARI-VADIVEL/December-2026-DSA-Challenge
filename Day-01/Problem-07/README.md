@@ -29,3 +29,13 @@ Count exclusive suffixes on both sides and include both orders.
 </details>
 
 After your attempt: [Explanation](Explanation.md) · [Java reference](Solution.java) · [Tests](TestCases.md)
+
+## Interview follow-up
+
+How would the answer change for unordered pairs of ideas?
+
+<details><summary>Check your reasoning</summary>
+
+For each pair of initial letters use the product of the two exclusive suffix counts once. The original factor of two counts the two possible orders.
+
+</details>
