@@ -23,3 +23,14 @@ Each pair has a unique right endpoint, so summing new bad pairs counts each one 
 ## Common mistake
 
 The answer can exceed int. Count earlier keys before inserting the current key.
+
+## Trace exercise
+
+For [4,5,6,4], only the last index creates bad pairs.
+
+| index | value minus index | prior matches | new bad pairs |
+|---|---|---|---|
+| 0 | 4 | 0 | 0 |
+| 1 | 4 | 1 | 0 |
+| 2 | 4 | 2 | 0 |
+| 3 | 1 | 0 | 3 |
