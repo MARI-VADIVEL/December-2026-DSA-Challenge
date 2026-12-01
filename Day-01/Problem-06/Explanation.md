@@ -23,3 +23,14 @@ Only the old and new colors can change membership after one repaint. Sparse maps
 ## Common mistake
 
 Remove colors whose count reaches zero; test repainting with the same color.
+
+## Trace exercise
+
+The last repaint preserves the count.
+
+| update | active color counts | distinct |
+|---|---|---|
+| ball 0 → 4 | 4:1 | 1 |
+| ball 1 → 5 | 4:1, 5:1 | 2 |
+| ball 0 → 5 | 5:2 | 1 |
+| ball 1 → 5 | 5:2 | 1 |
