@@ -23,3 +23,13 @@ Track the color on each painted ball and the ball count per active color.
 </details>
 
 After your attempt: [Explanation](Explanation.md) · [Java reference](Solution.java) · [Tests](TestCases.md)
+
+## Interview follow-up
+
+How would you support a query that removes paint?
+
+<details><summary>Check your reasoning</summary>
+
+Remove the ball mapping if present, decrement the old color count and erase a zero count. Leave an unpainted ball unchanged. The number of active colors is still the count-map size.
+
+</details>
