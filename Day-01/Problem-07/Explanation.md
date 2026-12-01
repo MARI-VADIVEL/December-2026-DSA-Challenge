@@ -23,3 +23,13 @@ A shared suffix would recreate a listed word. Choosing one exclusive suffix on e
 ## Common mistake
 
 Use long multiplication and remember that reversed order is distinct.
+
+## Trace exercise
+
+For [ax,ay,bx,bz,cw], sum the three contributions to obtain 10.
+
+| initial pair | shared suffixes | exclusive counts | ordered choices |
+|---|---|---|---|
+| a,b | x | 1 and 1 | 2 |
+| a,c | none | 2 and 1 | 4 |
+| b,c | none | 2 and 1 | 4 |
