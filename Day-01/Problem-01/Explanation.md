@@ -23,3 +23,14 @@ Each pair consumes two equal values. Pairing immediately reaches floor(count/2) 
 ## Common mistake
 
 Subtract two elements per pair when computing leftovers.
+
+## Trace exercise
+
+[0,0,1,0] gives [1,2].
+
+| value | unmatched after step | total pairs |
+|---|---|---|
+| 0 | {0} | 0 |
+| 0 | {} | 1 |
+| 1 | {1} | 1 |
+| 0 | {0,1} | 1 |
