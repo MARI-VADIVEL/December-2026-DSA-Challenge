@@ -40,3 +40,13 @@
 - Count pairs by an invariant · [2364. Count Number of Bad Pairs](Day-01/Problem-05/README.md)
 - Two coordinated hash maps · [3160. Find the Number of Distinct Colors Among the Balls](Day-01/Problem-06/README.md)
 - Suffix sets and ordered counting · [2306. Naming a Company](Day-01/Problem-07/README.md)
+
+## Day 02 string patterns
+
+- Character frequencies · [1941. Check if All Characters Have Equal Number of Occurrences](Day-02/Problem-01/README.md)
+- Digit-to-index counts · [2283. Check if Number Has Equal Digit Count and Digit Value](Day-02/Problem-02/README.md)
+- Frequency deficits · [1347. Minimum Number of Steps to Make Two Strings Anagram](Day-02/Problem-03/README.md)
+- Odd counts and palindrome centers · [1400. Construct K Palindrome Strings](Day-02/Problem-04/README.md)
+- Trim matching end runs · [1750. Minimum Length of String After Deleting Similar Ends](Day-02/Problem-05/README.md)
+- Left-to-right token parsing · [1410. HTML Entity Parser](Day-02/Problem-06/README.md)
+- Count choices between seat pairs · [2147. Number of Ways to Divide a Long Corridor](Day-02/Problem-07/README.md)
