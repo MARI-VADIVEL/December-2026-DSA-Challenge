@@ -33,3 +33,19 @@ What changes if the input may be invalid?
 Reject a size outside 1..n before grouping. After processing, a nonempty pending bucket proves that its size class could not be partitioned.
 
 </details>
+
+## Offline practice
+
+Compile `Main.java` and your `Solution.java` in this folder. Run `java Main` and enter `5 2 1 2 2 2`. One valid output is `[[1], [0, 2], [3, 4]]`. [Starter and input format](Main.java)
+
+## Debugging drill
+
+A solution places a full bucket into the result, then calls bucket.clear(). What happens for [1,1]?
+
+<details><summary>Reveal the diagnosis and fix</summary>
+
+The output holds references to the cleared lists. A returned group can appear empty or change when reused. Remove the full bucket from the map or copy it before clearing.
+
+[Compare approaches](Baseline.java) · [Executable cross-check](CrossCheck.java)
+
+</details>
