@@ -33,3 +33,19 @@ Can independently processed chunks be combined?
 Use global indices for the keys in both chunks. Cross-chunk good pairs are the sum of leftCount[key] times rightCount[key]. Subtract this from leftLength times rightLength and add the two internal bad counts. Use long products.
 
 </details>
+
+## Offline practice
+
+Compile `Main.java` and your `Solution.java` in this folder. Run `java Main` and enter `4 2 3 2 5`. One valid output is `3`. [Starter and input format](Main.java)
+
+## Debugging drill
+
+A solution updates the current key count before reading how many earlier keys match. Trace [1].
+
+<details><summary>Reveal the diagnosis and fix</summary>
+
+There are zero earlier indices. Updating first gives one matching index, which makes the bad-pair increment negative. Read the prior frequency before insertion.
+
+[Compare approaches](Baseline.java) · [Executable cross-check](CrossCheck.java)
+
+</details>
