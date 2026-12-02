@@ -33,3 +33,19 @@ If the input is sorted and cannot be modified, can you remove the hash set?
 Use left and right indices. A negative sum needs a larger left value; a positive sum needs a smaller right value. The first zero sum has the largest feasible magnitude because the array bounds move inward.
 
 </details>
+
+## Offline practice
+
+Compile `Main.java` and your `Solution.java` in this folder. Run `java Main` and enter `4 -8 3 8 -3`. One valid output is `8`. [Starter and input format](Main.java)
+
+## Debugging drill
+
+A scan returns as soon as it finds an opposite. Find a four-number input that breaks it.
+
+<details><summary>Reveal the diagnosis and fix</summary>
+
+[2,-2,9,-9] exposes the early return. The first match is 2, while 9 qualifies later. Keep the largest verified magnitude until the scan ends.
+
+[Compare approaches](Baseline.java) · [Executable cross-check](CrossCheck.java)
+
+</details>
