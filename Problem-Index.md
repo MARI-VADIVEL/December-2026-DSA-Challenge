@@ -2,19 +2,19 @@
 
 | ID | Assignment | Day | Difficulty | Pattern | Judge verdict |
 |---|---|---|---|---|---|
-| 2341 | [Maximum Number of Pairs in Array](Day-01/Problem-01/README.md) | 01 | Easy | Unmatched values | Unconfirmed (learner attempt recorded) |
+| 2341 | [Maximum Number of Pairs in Array](Day-01/Problem-01/README.md) | 01 | Easy | Unmatched values | [Accepted](https://leetcode.com/submissions/detail/2207224641/) |
 | 2441 | [Largest Positive Integer That Exists With Its Negative](Day-01/Problem-02/README.md) | 01 | Easy | Opposite-value lookup | Unsubmitted |
 | 2150 | [Find All Lonely Numbers in the Array](Day-01/Problem-03/README.md) | 01 | Medium | Frequency and neighbor lookups | Unsubmitted |
 | 1282 | [Group the People Given the Group Size They Belong To](Day-01/Problem-04/README.md) | 01 | Medium | Hash buckets by required size | Unsubmitted |
 | 2364 | [Count Number of Bad Pairs](Day-01/Problem-05/README.md) | 01 | Medium | Count pairs by an invariant | Unsubmitted |
 | 3160 | [Find the Number of Distinct Colors Among the Balls](Day-01/Problem-06/README.md) | 01 | Medium | Two coordinated hash maps | Unsubmitted |
 | 2306 | [Naming a Company](Day-01/Problem-07/README.md) | 01 | Hard | Suffix sets and ordered counting | Unsubmitted |
-| 1941 | [Check if All Characters Have Equal Number of Occurrences](Day-02/Problem-01/README.md) | 02 | Easy | Character frequencies | Unsubmitted |
-| 2283 | [Check if Number Has Equal Digit Count and Digit Value](Day-02/Problem-02/README.md) | 02 | Easy | Digit-to-index counts | Unsubmitted |
-| 1347 | [Minimum Number of Steps to Make Two Strings Anagram](Day-02/Problem-03/README.md) | 02 | Medium | Frequency deficits | Unsubmitted |
-| 1400 | [Construct K Palindrome Strings](Day-02/Problem-04/README.md) | 02 | Medium | Odd counts and palindrome centers | Unsubmitted |
-| 1750 | [Minimum Length of String After Deleting Similar Ends](Day-02/Problem-05/README.md) | 02 | Medium | Trim matching end runs | Unsubmitted |
-| 1410 | [HTML Entity Parser](Day-02/Problem-06/README.md) | 02 | Medium | Left-to-right token parsing | Unsubmitted |
-| 2147 | [Number of Ways to Divide a Long Corridor](Day-02/Problem-07/README.md) | 02 | Hard | Count choices between seat pairs | Unsubmitted |
+| 1941 | [Check if All Characters Have Equal Number of Occurrences](Day-02/Problem-01/README.md) | 02 | Easy | Character frequencies | [Accepted](https://leetcode.com/submissions/detail/2207933853/) |
+| 2283 | [Check if Number Has Equal Digit Count and Digit Value](Day-02/Problem-02/README.md) | 02 | Easy | Digit-to-index counts | [Accepted](https://leetcode.com/submissions/detail/2207934211/) |
+| 1347 | [Minimum Number of Steps to Make Two Strings Anagram](Day-02/Problem-03/README.md) | 02 | Medium | Frequency deficits | [Accepted](https://leetcode.com/submissions/detail/2207934769/) |
+| 1400 | [Construct K Palindrome Strings](Day-02/Problem-04/README.md) | 02 | Medium | Odd counts and palindrome centers | [Accepted](https://leetcode.com/submissions/detail/2207941389/) |
+| 1750 | [Minimum Length of String After Deleting Similar Ends](Day-02/Problem-05/README.md) | 02 | Medium | Trim matching end runs | [Accepted](https://leetcode.com/submissions/detail/2207942045/) |
+| 1410 | [HTML Entity Parser](Day-02/Problem-06/README.md) | 02 | Medium | Left-to-right token parsing | [Accepted](https://leetcode.com/submissions/detail/2207942523/) |
+| 2147 | [Number of Ways to Divide a Long Corridor](Day-02/Problem-07/README.md) | 02 | Hard | Count choices between seat pairs | [Accepted](https://leetcode.com/submissions/detail/2207942846/) |
 
 [Public historical sample](Solved-Baseline.csv)

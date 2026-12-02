@@ -24,3 +24,7 @@ All seven AI-assisted Java references were published before this review. New pro
 - **Mistakes and weak areas:** None established from the available attempt. Hint use, confidence, study minutes and revision dates are unreported.
 - **Interview revision:** Explain why the extra index increment is safe on [4,4,4] and how sorting affects the input.
 - **Dec 2:** Start by submitting #2341, then attempt #2441 independently. Keep the same seven assignments and record individual verdicts as evidence arrives.
+
+## December 2 reconciliation
+
+LeetCode confirms [#2341](https://leetcode.com/submissions/detail/2207224641/) was accepted December 1 at 7:40 PM IST after assignment. Day 01 stands at 1/7. Carry forward #2441, #2150, #1282, #2364, #3160 and #2306. The repository contains a learner-provided #2341 attempt and a separate AI-assisted reference. The judge record establishes the verdict only.

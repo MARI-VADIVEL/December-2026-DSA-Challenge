@@ -2,6 +2,18 @@
 
 Scheduled Dec 3, started Dec 2 at learner request. Seven string problems assigned: two Easy, four Medium, one Hard. Target practice time: 195 minutes.
 
-Confirmed completions: 0. All seven pending. Attempts, hints, confidence and actual minutes await learner evidence. Local Java checks passed: 25. The earlier Day 01 assignments keep their original tracking rows.
+At assignment time on Dec 2, all seven were pending. Local Java checks passed: 25. The earlier Day 01 assignments keep their original tracking rows.
 
 First practice: count letters in #1941, then trace the counts for a word with one letter and a word with unequal frequencies.
+
+## December 2 evening review
+
+All seven string assignments have verified LeetCode acceptances dated December 2 IST, including both Easy, all four Medium and the Hard. The earlier #2341 submission brings the challenge total to 8/210 (3.81%). Across the two sets, 14 were assigned: four Easy, eight Medium and two Hard. Six Day 01 assignments carry forward.
+
+The [index](../Problem-Index.md) links each verified submission. All 14 primary Java files are AI-assisted references. A separate learner-provided attempt exists for #2341. The recent accepted list verifies verdicts; it does not establish which source was submitted. Time, exact attempts, hints and confidence remain unreported.
+
+Today's main-branch history contained 61 distinct commits before this review: 30 Day 01 practice commits, 30 early Day 02 commits, and one Java header cleanup. This review adds a single tracking commit. New problem uploads during the evening review: zero. Daily target shortfall: zero.
+
+**Learning and revision.** For #1941, subtracting the character code of a from a lowercase letter gives an index from 0 to 25. For “aabb”, only the a and b counters are 2. A zero means an unused letter and can be skipped. For #2283 an indexed zero is a claim about a digit's frequency and must still be checked. The learner's questions identify this distinction for revision; no wrong submission or broader weakness was established.
+
+**December 3 adjustment.** Day 02 is already complete. First trace these two zero-count cases without looking at code. Then attempt #2441 from the Day 01 backlog using a set to look up each number's opposite.
