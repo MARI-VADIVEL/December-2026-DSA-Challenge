@@ -39,3 +39,19 @@ How would the answer change for unordered pairs of ideas?
 For each pair of initial letters use the product of the two exclusive suffix counts once. The original factor of two counts the two possible orders.
 
 </details>
+
+## Offline practice
+
+Compile `Main.java` and your `Solution.java` in this folder. Run `java Main` and enter `4 ax ay by bz`. One valid output is `2`. [Starter and input format](Main.java)
+
+## Debugging drill
+
+A solution accepts a pair when either swapped word is absent. Test the ordered pair ax, by in [ax,by,bx].
+
+<details><summary>Reveal the diagnosis and fix</summary>
+
+The swaps yield bx and ay. bx already exists, so the pair fails even though ay is new. Both resulting words must be absent.
+
+[Compare approaches](Baseline.java) · [Executable cross-check](CrossCheck.java)
+
+</details>
