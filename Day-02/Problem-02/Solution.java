@@ -1,4 +1,3 @@
-// AI-assisted Java 17 reference solution.
 class Solution {
     public boolean digitCount(String num) {
         int[] counts = new int[10];

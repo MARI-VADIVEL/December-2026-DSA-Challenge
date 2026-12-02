@@ -1,4 +1,3 @@
-// AI-assisted Java 17 reference solution.
 class Solution {
     public String entityParser(String text) {
         String[] tokens = {"&amp;", "&quot;", "&apos;", "&lt;", "&gt;", "&frasl;"};

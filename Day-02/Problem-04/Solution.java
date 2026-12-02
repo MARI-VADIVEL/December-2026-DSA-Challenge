@@ -1,4 +1,3 @@
-// AI-assisted Java 17 reference solution.
 class Solution {
     public boolean canConstruct(String s, int k) {
         if (k > s.length()) return false;

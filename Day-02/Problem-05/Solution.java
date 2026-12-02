@@ -1,4 +1,3 @@
-// AI-assisted Java 17 reference solution.
 class Solution {
     public int minimumLength(String s) {
         int left = 0;

@@ -4,4 +4,4 @@ Java 17 placement preparation from December 2 through December 31, 2026. Goal: 2
 
 [Roadmap](ROADMAP.md) · [Progress](PROGRESS.md) · [Problem index](Problem-Index.md) · [Topic index](Topic-Index.md) · [Workflow](WORKFLOW.md)
 
-Each assigned problem gets a slot under its day with a README (overview, constraints and progressive hints), Solution.java, Explanation.md and TestCases.md. The Java file identifies its source. Attempt the problem before opening the solution or explanation.
+Each assigned problem gets a slot under its day with a README (overview, constraints and progressive hints), Solution.java, Explanation.md and TestCases.md. The progress tracker identifies each solution’s source. Attempt the problem before opening the solution or explanation.

@@ -1,4 +1,3 @@
-// AI-assisted Java 17 reference solution.
 class Solution {
     public int numberOfWays(String corridor) {
         final int mod = 1_000_000_007;

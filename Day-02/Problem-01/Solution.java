@@ -1,4 +1,3 @@
-// AI-assisted Java 17 reference solution.
 class Solution {
     public boolean areOccurrencesEqual(String s) {
         int[] counts = new int[26];

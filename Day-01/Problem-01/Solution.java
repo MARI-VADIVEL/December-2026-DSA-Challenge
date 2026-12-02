@@ -1,4 +1,3 @@
-// AI-assisted reference solution for Java 17.
 class Solution {
     public int[] numberOfPairs(int[] nums) {
         boolean[] waiting = new boolean[101];

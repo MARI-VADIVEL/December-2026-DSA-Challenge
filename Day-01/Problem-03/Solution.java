@@ -1,4 +1,3 @@
-// AI-assisted reference solution for Java 17.
 import java.util.*;
 
 class Solution {

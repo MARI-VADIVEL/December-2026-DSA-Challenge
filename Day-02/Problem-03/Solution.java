@@ -1,4 +1,3 @@
-// AI-assisted Java 17 reference solution.
 class Solution {
     public int minSteps(String s, String t) {
         int[] balance = new int[26];
