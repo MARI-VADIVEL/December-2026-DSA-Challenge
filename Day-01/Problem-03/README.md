@@ -33,3 +33,19 @@ Which input makes a presence-only set incorrectly report a lonely value?
 [4,4,9]. A set contains 4 and neither neighbor; it misses the second 4. Counts eliminate both copies, leaving 9.
 
 </details>
+
+## Offline practice
+
+Compile `Main.java` and your `Solution.java` in this folder. Run `java Main` and enter `6 4 7 7 9 10 0`. One valid output is `[4, 0]`. [Starter and input format](Main.java)
+
+## Debugging drill
+
+A sorted scan accepts a value if either neighboring gap exceeds one. Test [1,2,8].
+
+<details><summary>Reveal the diagnosis and fix</summary>
+
+Only 8 is lonely. For 2 the right gap is 6, but the left gap is 1. Check both sides and treat a missing endpoint as clear.
+
+[Compare approaches](Baseline.java) · [Executable cross-check](CrossCheck.java)
+
+</details>
