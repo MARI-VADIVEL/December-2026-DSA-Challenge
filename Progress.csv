@@ -1,6 +1,6 @@
 date_ist,day,topic,problem_id,title,difficulty,learning_status,attempted,judge_verdict,evidence,solution_source,study_minutes,attempt_count,hint_stage,github_status,confidence,mistakes,revision_due
 2026-12-02,01,Unmatched values,2341,Maximum Number of Pairs in Array,Easy,Accepted,Yes,Accepted,Code shared in chat. https://leetcode.com/submissions/detail/2207224641/,Learner-provided code,,,,Published,,,
-2026-12-02,01,Opposite-value lookup,2441,Largest Positive Integer That Exists With Its Negative,Easy,Not Started,No,Unsubmitted,,AI-assisted reference only,,,,Published,,,
+2026-12-02,01,Opposite-value lookup,2441,Largest Positive Integer That Exists With Its Negative,Easy,Accepted,Yes,Accepted,User confirmed and LeetCode verified https://leetcode.com/submissions/detail/2208629582/,Learner-provided attempt and AI-assisted reference,,,,Published,,,
 2026-12-02,01,Frequency and neighbor lookups,2150,Find All Lonely Numbers in the Array,Medium,Not Started,No,Unsubmitted,,AI-assisted reference only,,,,Published,,,
 2026-12-02,01,Hash buckets by required size,1282,Group the People Given the Group Size They Belong To,Medium,Not Started,No,Unsubmitted,,AI-assisted reference only,,,,Published,,,
 2026-12-02,01,Count pairs by an invariant,2364,Count Number of Bad Pairs,Medium,Not Started,No,Unsubmitted,,AI-assisted reference only,,,,Published,,,

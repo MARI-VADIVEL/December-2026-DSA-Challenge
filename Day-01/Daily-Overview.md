@@ -28,3 +28,7 @@ All seven AI-assisted Java references were published before this review. New pro
 ## December 2 reconciliation
 
 LeetCode confirms [#2341](https://leetcode.com/submissions/detail/2207224641/) was accepted December 1 at 7:40 PM IST after assignment. Day 01 stands at 1/7. Carry forward #2441, #2150, #1282, #2364, #3160 and #2306. The repository contains a learner-provided #2341 attempt and a separate AI-assisted reference. The judge record establishes the verdict only.
+
+## December 3 update
+
+[#2441 was accepted](https://leetcode.com/submissions/detail/2208629582/) at 6:24 PM IST. Day 01 now has 2/7 verified accepts. Carry forward #2150, #1282, #2364, #3160 and #2306.

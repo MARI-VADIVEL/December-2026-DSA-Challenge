@@ -49,3 +49,7 @@ A scan returns as soon as it finds an opposite. Find a four-number input that br
 [Compare approaches](Baseline.java) · [Executable cross-check](CrossCheck.java)
 
 </details>
+
+## Submission record
+
+[Learner-provided HashSet attempt](Attempt-01/Solution.java) shared in chat. [LeetCode accepted submission](https://leetcode.com/submissions/detail/2208629582/). The [AI-assisted reference](Solution.java) is stored separately.
