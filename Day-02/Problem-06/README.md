@@ -21,3 +21,23 @@ After a match, advance by its entire length. Never rescan emitted text.
 </details>
 
 After your attempt: [Explanation](Explanation.md) · [AI-assisted Java reference](Solution.java) · [Edge tests](TestCases.md)
+
+## Console exercise
+
+Compile with `javac Main.java Solution.java`. Run `java Main` and enter these lines:
+
+```text
+A &amp; B
+```
+
+Expected output: `A & B`.
+
+## Interview drill
+
+What does `&amp;gt;` become after exactly one decoding pass?
+
+<details><summary>Compare your reasoning</summary>
+
+The four-character result is `&gt;`. The new ampersand is output and never visited as input.
+
+</details>
