@@ -13,3 +13,11 @@ Scheduled December 3. Started early December 2. Use the practice prompts first.
 | [2147. Number of Ways to Divide a Long Corridor](Problem-07/README.md) | Count choices between seat pairs | Hard | 45 |
 
 [Overview](Daily-Overview.md) · [Interview notes](Interview-Notes.md) · [Mistake log](Mistakes-and-Learnings.md)
+
+## December 3 practice
+
+All seven submissions were accepted on December 2. Each problem link above now includes a console exercise and a debugging or interview prompt. Reference materials and test code are AI-assisted. The [problem index](../Problem-Index.md) links the learner's verified submissions.
+
+For revision, trace `zz` in #1941 and `030` in #2283. Explain what a zero means in each counter array. Then resume [#2441 from Day 01](../Day-01/Problem-02/README.md).
+
+Run `python Day-02/run_tests.py` from the repository root with a JDK 17+ installation. The runner checks the published examples, independent small-input comparisons and problem-specific limits.
