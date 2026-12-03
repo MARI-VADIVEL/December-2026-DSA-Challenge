@@ -21,3 +21,24 @@ Also check that k nonempty strings can be formed.
 </details>
 
 After your attempt: [Explanation](Explanation.md) · [AI-assisted Java reference](Solution.java) · [Edge tests](TestCases.md)
+
+## Console exercise
+
+Compile with `javac Main.java Solution.java`. Run `java Main` and enter these lines:
+
+```text
+aabbc
+3
+```
+
+Expected output: `true`.
+
+## Interview drill
+
+For `aabb`, why can k be 3 even though no frequency is odd?
+
+<details><summary>Compare your reasoning</summary>
+
+Use aa, b, b. The number of odd frequencies gives a lower bound on required centers. You can split pairs to make additional groups.
+
+</details>
