@@ -21,3 +21,23 @@ Convert a digit character to an integer with ch - &#x27;0&#x27;.
 </details>
 
 After your attempt: [Explanation](Explanation.md) · [AI-assisted Java reference](Solution.java) · [Edge tests](TestCases.md)
+
+## Console exercise
+
+Compile with `javac Main.java Solution.java`. Run `java Main` and enter these lines:
+
+```text
+1210
+```
+
+Expected output: `true`.
+
+## Interview drill
+
+For `030`, which position disproves the claim immediately?
+
+<details><summary>Compare your reasoning</summary>
+
+Index 0 claims zero copies of digit 0. The string actually contains two. Skipping a written zero would discard evidence.
+
+</details>
