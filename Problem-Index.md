@@ -16,5 +16,12 @@
 | 1750 | [Minimum Length of String After Deleting Similar Ends](Day-02/Problem-05/README.md) | 02 | Medium | Trim matching end runs | [Accepted](https://leetcode.com/submissions/detail/2207942045/) |
 | 1410 | [HTML Entity Parser](Day-02/Problem-06/README.md) | 02 | Medium | Left-to-right token parsing | [Accepted](https://leetcode.com/submissions/detail/2207942523/) |
 | 2147 | [Number of Ways to Divide a Long Corridor](Day-02/Problem-07/README.md) | 02 | Hard | Count choices between seat pairs | [Accepted](https://leetcode.com/submissions/detail/2207942846/) |
+| 2000 | [Reverse Prefix of Word](Day-03/Problem-01/README.md) | 03 | Easy | Reverse a bounded prefix | Unsubmitted |
+| 905 | [Sort Array By Parity](Day-03/Problem-02/README.md) | 03 | Easy | In-place parity partition | Unsubmitted |
+| 1855 | [Maximum Distance Between a Pair of Values](Day-03/Problem-03/README.md) | 03 | Medium | Monotone index scan | Unsubmitted |
+| 1813 | [Sentence Similarity III](Day-03/Problem-04/README.md) | 03 | Medium | Match words from both ends | Unsubmitted |
+| 2337 | [Move Pieces to Obtain a String](Day-03/Problem-05/README.md) | 03 | Medium | Align pieces while skipping blanks | Unsubmitted |
+| 1574 | [Shortest Subarray to be Removed to Make Array Sorted](Day-03/Problem-06/README.md) | 03 | Medium | Join sorted prefix and suffix | Unsubmitted |
+| 1537 | [Get the Maximum Score](Day-03/Problem-07/README.md) | 03 | Hard | Merge sorted paths at common values | Unsubmitted |
 
 [Public historical sample](Solved-Baseline.csv)

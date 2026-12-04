@@ -50,3 +50,13 @@
 - Trim matching end runs · [1750. Minimum Length of String After Deleting Similar Ends](Day-02/Problem-05/README.md)
 - Left-to-right token parsing · [1410. HTML Entity Parser](Day-02/Problem-06/README.md)
 - Count choices between seat pairs · [2147. Number of Ways to Divide a Long Corridor](Day-02/Problem-07/README.md)
+
+## Day 03 two-pointer patterns
+
+- Reverse a bounded prefix · [2000. Reverse Prefix of Word](Day-03/Problem-01/README.md)
+- In-place parity partition · [905. Sort Array By Parity](Day-03/Problem-02/README.md)
+- Monotone index scan · [1855. Maximum Distance Between a Pair of Values](Day-03/Problem-03/README.md)
+- Match words from both ends · [1813. Sentence Similarity III](Day-03/Problem-04/README.md)
+- Align pieces while skipping blanks · [2337. Move Pieces to Obtain a String](Day-03/Problem-05/README.md)
+- Join sorted prefix and suffix · [1574. Shortest Subarray to be Removed to Make Array Sorted](Day-03/Problem-06/README.md)
+- Merge sorted paths at common values · [1537. Get the Maximum Score](Day-03/Problem-07/README.md)
