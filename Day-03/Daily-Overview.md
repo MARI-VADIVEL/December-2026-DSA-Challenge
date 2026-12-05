@@ -13,3 +13,14 @@ For revision, explain when zero counts can be skipped in #1941 and why #2283 mus
 The morning's 30 commits comprised four per problem, one for learning and interview notes, and one for the tracker and indexes. This review adds one tracking commit and zero problem uploads. All seven Java files were published earlier as references. The submission record verifies the learner's verdict. The tracker keeps code source, hints, attempts, confidence and revision separate.
 
 For interview revision, trace #2000 on “abcb” with target b. The first b ends the reversible prefix at index 1, so the final two characters stay in place. On December 5, continue with sliding windows.
+
+## December 5 verified results
+
+All seven two-pointer assignments have verified acceptances. Six were accepted on December 5.
+
+- [#905 Sort Array By Parity](https://leetcode.com/submissions/detail/2209931697/)
+- [#1855 Maximum Distance Between a Pair of Values](https://leetcode.com/submissions/detail/2209932092/)
+- [#1813 Sentence Similarity III](https://leetcode.com/submissions/detail/2209932768/)
+- [#2337 Move Pieces to Obtain a String](https://leetcode.com/submissions/detail/2209933274/)
+- [#1574 Shortest Subarray to be Removed to Make Array Sorted](https://leetcode.com/submissions/detail/2209933887/)
+- [#1537 Get the Maximum Score](https://leetcode.com/submissions/detail/2209934174/)

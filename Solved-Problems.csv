@@ -250,6 +250,7 @@ problem_id,title,difficulty,slug,evidence
 896,Monotonic Array,Easy,monotonic-array,December 1 accepted export
 901,Online Stock Span,Medium,online-stock-span,December 1 accepted export
 904,Fruit Into Baskets,Medium,fruit-into-baskets,December 1 accepted export
+905,Sort Array By Parity,Easy,sort-array-by-parity,https://leetcode.com/submissions/detail/2209931697/
 912,Sort an Array,Medium,sort-an-array,December 1 accepted export
 917,Reverse Only Letters,Easy,reverse-only-letters,December 1 accepted export
 921,Minimum Add to Make Parentheses Valid,Medium,minimum-add-to-make-parentheses-valid,December 1 accepted export
@@ -306,11 +307,13 @@ problem_id,title,difficulty,slug,evidence
 1512,Number of Good Pairs,Easy,number-of-good-pairs,December 1 accepted export
 1518,Water Bottles,Easy,water-bottles,December 1 accepted export
 1536,Minimum Swaps to Arrange a Binary Grid,Medium,minimum-swaps-to-arrange-a-binary-grid,December 1 accepted export
+1537,Get the Maximum Score,Hard,get-the-maximum-score,https://leetcode.com/submissions/detail/2209934174/
 1539,Kth Missing Positive Number,Easy,kth-missing-positive-number,December 1 accepted export
 1541,Minimum Insertions to Balance a Parentheses String,Medium,minimum-insertions-to-balance-a-parentheses-string,December 1 accepted export
 1545,Find Kth Bit in Nth Binary String,Medium,find-kth-bit-in-nth-binary-string,December 1 accepted export
 1550,Three Consecutive Odds,Easy,three-consecutive-odds,December 1 accepted export
 1569,Number of Ways to Reorder Array to Get Same BST,Hard,number-of-ways-to-reorder-array-to-get-same-bst,December 1 accepted export
+1574,Shortest Subarray to be Removed to Make Array Sorted,Medium,shortest-subarray-to-be-removed-to-make-array-sorted,https://leetcode.com/submissions/detail/2209933887/
 1582,Special Positions in a Binary Matrix,Easy,special-positions-in-a-binary-matrix,December 1 accepted export
 1652,Defuse the Bomb,Easy,defuse-the-bomb,December 1 accepted export
 1653,Minimum Deletions to Make String Balanced,Medium,minimum-deletions-to-make-string-balanced,December 1 accepted export
@@ -324,7 +327,9 @@ problem_id,title,difficulty,slug,evidence
 1768,Merge Strings Alternately,Easy,merge-strings-alternately,December 1 accepted export
 1784,Check if Binary String Has at Most One Segment of Ones,Easy,check-if-binary-string-has-at-most-one-segment-of-ones,December 1 accepted export
 1793,Maximum Score of a Good Subarray,Hard,maximum-score-of-a-good-subarray,December 1 accepted export
+1813,Sentence Similarity III,Medium,sentence-similarity-iii,https://leetcode.com/submissions/detail/2209932768/
 1822,Sign of the Product of an Array,Easy,sign-of-the-product-of-an-array,December 1 accepted export
+1855,Maximum Distance Between a Pair of Values,Medium,maximum-distance-between-a-pair-of-values,https://leetcode.com/submissions/detail/2209932092/
 1869,Longer Contiguous Segments of Ones than Zeros,Easy,longer-contiguous-segments-of-ones-than-zeros,December 1 accepted export
 1876,Substrings of Size Three with Distinct Characters,Easy,substrings-of-size-three-with-distinct-characters,December 1 accepted export
 1877,Minimize Maximum Pair Sum in Array,Medium,minimize-maximum-pair-sum-in-array,December 1 accepted export
@@ -355,6 +360,7 @@ problem_id,title,difficulty,slug,evidence
 2315,Count Asterisks,Easy,count-asterisks,December 1 accepted export
 2333,Minimum Sum of Squared Difference,Medium,minimum-sum-of-squared-difference,December 1 accepted export
 2335,Minimum Amount of Time to Fill Cups,Easy,minimum-amount-of-time-to-fill-cups,December 1 accepted export
+2337,Move Pieces to Obtain a String,Medium,move-pieces-to-obtain-a-string,https://leetcode.com/submissions/detail/2209933274/
 2341,Maximum Number of Pairs in Array,Easy,maximum-number-of-pairs-in-array,https://leetcode.com/submissions/detail/2207224641/
 2389,Longest Subsequence With Limited Sum,Easy,longest-subsequence-with-limited-sum,December 1 accepted export
 2402,Meeting Rooms III,Hard,meeting-rooms-iii,December 1 accepted export
@@ -405,6 +411,7 @@ problem_id,title,difficulty,slug,evidence
 3517,Smallest Palindromic Rearrangement I,Medium,smallest-palindromic-rearrangement-i,December 1 accepted export
 3536,Maximum Product of Two Digits,Easy,maximum-product-of-two-digits,December 1 accepted export
 3541,Find Most Frequent Vowel and Consonant,Easy,find-most-frequent-vowel-and-consonant,December 1 accepted export
+3561,Resulting String After Adjacent Removals,Medium,resulting-string-after-adjacent-removals,https://leetcode.com/submissions/detail/2209929836/
 3591,Check if Any Element Has Prime Frequency,Easy,check-if-any-element-has-prime-frequency,December 1 accepted export
 3600,Maximize Spanning Tree Stability with Upgrades,Hard,maximize-spanning-tree-stability-with-upgrades,December 1 accepted export
 3606,Coupon Code Validator,Easy,coupon-code-validator,December 1 accepted export
