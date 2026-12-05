@@ -60,3 +60,13 @@
 - Align pieces while skipping blanks · [2337. Move Pieces to Obtain a String](Day-03/Problem-05/README.md)
 - Join sorted prefix and suffix · [1574. Shortest Subarray to be Removed to Make Array Sorted](Day-03/Problem-06/README.md)
 - Merge sorted paths at common values · [1537. Get the Maximum Score](Day-03/Problem-07/README.md)
+
+## Day 04 sliding-window patterns
+
+- Count within a fixed window · [2379. Minimum Recolors to Get K Consecutive Black Blocks](Day-04/Problem-01/README.md)
+- Slide a decimal digit window · [2269. Find the K-Beauty of a Number](Day-04/Problem-02/README.md)
+- Separate baseline from window gain · [1052. Grumpy Bookstore Owner](Day-04/Problem-03/README.md)
+- Fixed window with distinct values · [2461. Maximum Sum of Distinct Subarrays With Length K](Day-04/Problem-04/README.md)
+- Shrink on a frequency violation · [2958. Length of Longest Subarray With at Most K Frequency](Day-04/Problem-05/README.md)
+- Count valid starts for each end · [1358. Number of Substrings Containing All Three Characters](Day-04/Problem-06/README.md)
+- Count windows below a score · [2302. Count Subarrays With Score Less Than K](Day-04/Problem-07/README.md)
