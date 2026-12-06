@@ -258,6 +258,7 @@ problem_id,title,difficulty,slug,evidence
 942,DI String Match,Easy,di-string-match,December 1 accepted export
 947,Most Stones Removed with Same Row or Column,Medium,most-stones-removed-with-same-row-or-column,December 1 accepted export
 961,N-Repeated Element in Size 2N Array,Easy,n-repeated-element-in-size-2n-array,December 1 accepted export
+974,Subarray Sums Divisible by K,Medium,subarray-sums-divisible-by-k,https://leetcode.com/submissions/detail/2210666725/
 977,Squares of a Sorted Array,Easy,squares-of-a-sorted-array,December 1 accepted export
 1002,Find Common Characters,Easy,find-common-characters,December 1 accepted export
 1004,Max Consecutive Ones III,Medium,max-consecutive-ones-iii,December 1 accepted export
@@ -270,6 +271,7 @@ problem_id,title,difficulty,slug,evidence
 1031,Maximum Sum of Two Non-Overlapping Subarrays,Medium,maximum-sum-of-two-non-overlapping-subarrays,December 1 accepted export
 1046,Last Stone Weight,Easy,last-stone-weight,December 1 accepted export
 1047,Remove All Adjacent Duplicates In String,Easy,remove-all-adjacent-duplicates-in-string,December 1 accepted export
+1074,Number of Submatrices That Sum to Target,Hard,number-of-submatrices-that-sum-to-target,https://leetcode.com/submissions/detail/2210667109/
 1089,Duplicate Zeros,Easy,duplicate-zeros,December 1 accepted export
 1154,Day of the Year,Easy,day-of-the-year,December 1 accepted export
 1161,Maximum Level Sum of a Binary Tree,Medium,maximum-level-sum-of-a-binary-tree,December 1 accepted export
@@ -280,6 +282,7 @@ problem_id,title,difficulty,slug,evidence
 1203,Sort Items by Groups Respecting Dependencies,Hard,sort-items-by-groups-respecting-dependencies,https://leetcode.com/submissions/detail/2208492593/
 1207,Unique Number of Occurrences,Easy,unique-number-of-occurrences,December 1 accepted export
 1208,Get Equal Substrings Within Budget,Medium,get-equal-substrings-within-budget,December 1 accepted export
+1310,XOR Queries of a Subarray,Medium,xor-queries-of-a-subarray,https://leetcode.com/submissions/detail/2210665744/
 1323,Maximum 69 Number,Easy,maximum-69-number,December 1 accepted export
 1329,Sort the Matrix Diagonally,Medium,sort-the-matrix-diagonally,December 1 accepted export
 1339,Maximum Product of Splitted Binary Tree,Medium,maximum-product-of-splitted-binary-tree,December 1 accepted export
@@ -321,6 +324,7 @@ problem_id,title,difficulty,slug,evidence
 1680,Concatenation of Consecutive Binary Numbers,Medium,concatenation-of-consecutive-binary-numbers,December 1 accepted export
 1684,Count the Number of Consistent Strings,Easy,count-the-number-of-consistent-strings,December 1 accepted export
 1689,Partitioning Into Minimum Number Of Deci-Binary Numbers,Medium,partitioning-into-minimum-number-of-deci-binary-numbers,December 1 accepted export
+1732,Find the Highest Altitude,Easy,find-the-highest-altitude,https://leetcode.com/submissions/detail/2210665176/
 1748,Sum of Unique Elements,Easy,sum-of-unique-elements,December 1 accepted export
 1750,Minimum Length of String After Deleting Similar Ends,Medium,minimum-length-of-string-after-deleting-similar-ends,https://leetcode.com/submissions/detail/2207942045/
 1758,Minimum Changes To Make Alternating Binary String,Easy,minimum-changes-to-make-alternating-binary-string,December 1 accepted export
@@ -345,6 +349,7 @@ problem_id,title,difficulty,slug,evidence
 2062,Count Vowel Substrings of a String,Easy,count-vowel-substrings-of-a-string,December 1 accepted export
 2089,Find Target Indices After Sorting Array,Easy,find-target-indices-after-sorting-array,December 1 accepted export
 2094,Finding 3-Digit Even Numbers,Easy,finding-3-digit-even-numbers,December 1 accepted export
+2097,Valid Arrangement of Pairs,Hard,valid-arrangement-of-pairs,https://leetcode.com/submissions/detail/2210664885/
 2106,Maximum Fruits Harvested After at Most K Steps,Hard,maximum-fruits-harvested-after-at-most-k-steps,December 1 accepted export
 2108,Find First Palindromic String in the Array,Easy,find-first-palindromic-string-in-the-array,December 1 accepted export
 2129,Capitalize the Title,Easy,capitalize-the-title,December 1 accepted export
@@ -355,6 +360,7 @@ problem_id,title,difficulty,slug,evidence
 2215,Find the Difference of Two Arrays,Easy,find-the-difference-of-two-arrays,December 1 accepted export
 2235,Add Two Integers,Easy,add-two-integers,December 1 accepted export
 2265,Count Nodes Equal to Average of Subtree,Medium,count-nodes-equal-to-average-of-subtree,December 1 accepted export
+2270,Number of Ways to Split Array,Medium,number-of-ways-to-split-array,https://leetcode.com/submissions/detail/2210666074/
 2283,Check if Number Has Equal Digit Count and Digit Value,Easy,check-if-number-has-equal-digit-count-and-digit-value,https://leetcode.com/submissions/detail/2207934211/
 2300,Successful Pairs of Spells and Potions,Medium,successful-pairs-of-spells-and-potions,December 1 accepted export
 2315,Count Asterisks,Easy,count-asterisks,December 1 accepted export
@@ -374,6 +380,7 @@ problem_id,title,difficulty,slug,evidence
 2520,Count the Digits That Divide a Number,Easy,count-the-digits-that-divide-a-number,December 1 accepted export
 2540,Minimum Common Value,Easy,minimum-common-value,December 1 accepted export
 2566,Maximum Difference by Remapping a Digit,Easy,maximum-difference-by-remapping-a-digit,December 1 accepted export
+2574,Left and Right Sum Differences,Easy,left-and-right-sum-differences,https://leetcode.com/submissions/detail/2210665457/
 2706,Buy Two Chocolates,Easy,buy-two-chocolates,December 1 accepted export
 2733,Neither Minimum nor Maximum,Easy,neither-minimum-nor-maximum,December 1 accepted export
 2778,Sum of Squares of Special Elements ,Easy,sum-of-squares-of-special-elements,December 1 accepted export

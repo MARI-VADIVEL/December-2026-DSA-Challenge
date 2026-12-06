@@ -30,12 +30,12 @@
 | 2958 | [Length of Longest Subarray With at Most K Frequency](Day-04/Problem-05/README.md) | 04 | Medium | Shrink on a frequency violation |  |
 | 1358 | [Number of Substrings Containing All Three Characters](Day-04/Problem-06/README.md) | 04 | Medium | Count valid starts for each end |  |
 | 2302 | [Count Subarrays With Score Less Than K](Day-04/Problem-07/README.md) | 04 | Hard | Count windows below a score |  |
-| 1732 | [Find the Highest Altitude](Day-05/Problem-01/README.md) | 05 | Easy | Running maximum of prefix sums |  |
-| 2574 | [Left and Right Sum Differences](Day-05/Problem-02/README.md) | 05 | Easy | Left and right running sums |  |
-| 1310 | [XOR Queries of a Subarray](Day-05/Problem-03/README.md) | 05 | Medium | Prefix XOR for range queries |  |
-| 2270 | [Number of Ways to Split Array](Day-05/Problem-04/README.md) | 05 | Medium | Compare prefix and suffix totals |  |
+| 1732 | [Find the Highest Altitude](Day-05/Problem-01/README.md) | 05 | Easy | Running maximum of prefix sums | [Accepted](https://leetcode.com/submissions/detail/2210665176/) |
+| 2574 | [Left and Right Sum Differences](Day-05/Problem-02/README.md) | 05 | Easy | Left and right running sums | [Accepted](https://leetcode.com/submissions/detail/2210665457/) |
+| 1310 | [XOR Queries of a Subarray](Day-05/Problem-03/README.md) | 05 | Medium | Prefix XOR for range queries | [Accepted](https://leetcode.com/submissions/detail/2210665744/) |
+| 2270 | [Number of Ways to Split Array](Day-05/Problem-04/README.md) | 05 | Medium | Compare prefix and suffix totals | [Accepted](https://leetcode.com/submissions/detail/2210666074/) |
 | 525 | [Contiguous Array](Day-05/Problem-05/README.md) | 05 | Medium | Earliest index of a repeated balance |  |
-| 974 | [Subarray Sums Divisible by K](Day-05/Problem-06/README.md) | 05 | Medium | Count equal prefix remainders |  |
-| 1074 | [Number of Submatrices That Sum to Target](Day-05/Problem-07/README.md) | 05 | Hard | Compress matrix bands into target-sum ranges |  |
+| 974 | [Subarray Sums Divisible by K](Day-05/Problem-06/README.md) | 05 | Medium | Count equal prefix remainders | [Accepted](https://leetcode.com/submissions/detail/2210666725/) |
+| 1074 | [Number of Submatrices That Sum to Target](Day-05/Problem-07/README.md) | 05 | Hard | Compress matrix bands into target-sum ranges | [Accepted](https://leetcode.com/submissions/detail/2210667109/) |
 
 [Public historical sample](Solved-Baseline.csv)
