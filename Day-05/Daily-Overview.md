@@ -1,16 +1,5 @@
-# Daily overview
+# December 6 practice
 
-| Metric | Value |
-|---|---|
-| Assigned | 0 |
-| Completed | Pending |
-| Accepted | 0 |
-| Pending IDs | None assigned |
-| Difficulty mix | Pending |
-| Study minutes | Unreported |
-| Verified commits | 0 |
-| Accepted / 210 | 0% |
+Seven exercises, two Easy, four Medium and one Hard. The planned time is 195 minutes. Begin with a running total, then use two prefix values to answer range queries. Finish by counting matching prefixes in a matrix band.
 
-## Topics and weak areas
-
-## Interview revision and next session
+For a warm-up, build the sum prefixes [0,2,3,6] for [2,1,3]. Subtract 2 from 6 to recover the sum of the last two values. For #1310, repeat the exercise using XOR and explain how the earlier terms cancel.
