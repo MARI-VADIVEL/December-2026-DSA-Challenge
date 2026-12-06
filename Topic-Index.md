@@ -70,3 +70,13 @@
 - Shrink on a frequency violation · [2958. Length of Longest Subarray With at Most K Frequency](Day-04/Problem-05/README.md)
 - Count valid starts for each end · [1358. Number of Substrings Containing All Three Characters](Day-04/Problem-06/README.md)
 - Count windows below a score · [2302. Count Subarrays With Score Less Than K](Day-04/Problem-07/README.md)
+
+## Day 05 prefix patterns
+
+- Running maximum of prefix sums · [1732. Find the Highest Altitude](Day-05/Problem-01/README.md)
+- Left and right running sums · [2574. Left and Right Sum Differences](Day-05/Problem-02/README.md)
+- Prefix XOR for range queries · [1310. XOR Queries of a Subarray](Day-05/Problem-03/README.md)
+- Compare prefix and suffix totals · [2270. Number of Ways to Split Array](Day-05/Problem-04/README.md)
+- Earliest index of a repeated balance · [525. Contiguous Array](Day-05/Problem-05/README.md)
+- Count equal prefix remainders · [974. Subarray Sums Divisible by K](Day-05/Problem-06/README.md)
+- Compress matrix bands into target-sum ranges · [1074. Number of Submatrices That Sum to Target](Day-05/Problem-07/README.md)

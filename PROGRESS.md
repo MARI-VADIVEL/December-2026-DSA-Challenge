@@ -1,6 +1,6 @@
 # Progress
 
-**Challenge accepted: 16 / 210 (7.62%).** Assigned: 28 across Days 01–04. Day 02 opened early on Dec 2. Study time unreported. All 28 primary reference solutions are AI-assisted references. Setup commits are tracked separately in the repository history.
+**Challenge accepted: 16 / 210 (7.62%).** Assigned: 35 across Days 01–05. Day 02 opened early on Dec 2. Study time unreported. All 35 primary reference solutions are AI-assisted references. Setup commits are tracked separately in the repository history.
 
 Use [Progress.csv](Progress.csv) for per-problem records and [Problem-Index.md](Problem-Index.md) for the assignment history.
 
@@ -15,3 +15,5 @@ December 4 evening: one Day 03 acceptance. [Evening review](Day-03/Daily-Overvie
 December 5: [Day 04](Day-04/README.md) opened with seven sliding-window assignments. [Reconciled solved list](Solved-Problems.csv) had 439 unique IDs at opening.
 
 December 5 evening: six additional verified accepts complete the Day 03 two-pointer set. The solved list now contains 446 unique IDs. [Daily review](Day-04/Daily-Overview.md#december-5-evening-review).
+
+December 6: [Day 05](Day-05/README.md) covers prefix sums, cancellation and prefix frequencies.
