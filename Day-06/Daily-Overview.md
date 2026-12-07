@@ -1,16 +1,5 @@
-# Daily overview
+# December 7 practice
 
-| Metric | Value |
-|---|---|
-| Assigned | 0 |
-| Completed | Pending |
-| Accepted | 0 |
-| Pending IDs | None assigned |
-| Difficulty mix | Pending |
-| Study minutes | Unreported |
-| Verified commits | 0 |
-| Accepted / 210 | 0% |
+Seven exercises, two Easy, four Medium and one Hard. Planned practice totals 195 minutes. Start by finding the first positive value in a sorted array containing repeated zeros. Trace both bounds before writing the loop.
 
-## Topics and weak areas
-
-## Interview revision and next session
+Next, reuse binary search on a matrix and on paired values. For the final three problems, search candidate answers. Write the yes/no test in plain English and explain why increasing a candidate preserves a yes answer.
