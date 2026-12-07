@@ -80,3 +80,13 @@
 - Earliest index of a repeated balance · [525. Contiguous Array](Day-05/Problem-05/README.md)
 - Count equal prefix remainders · [974. Subarray Sums Divisible by K](Day-05/Problem-06/README.md)
 - Compress matrix bands into target-sum ranges · [1074. Number of Submatrices That Sum to Target](Day-05/Problem-07/README.md)
+
+## Day 06 binary-search patterns
+
+- Find two lower bounds · [2529. Maximum Count of Positive Integer and Negative Integer](Day-06/Problem-01/README.md)
+- Search an integer square root · [367. Valid Perfect Square](Day-06/Problem-02/README.md)
+- Search a matrix by flat index · [74. Search a 2D Matrix](Day-06/Problem-03/README.md)
+- Locate a break in pair alignment · [540. Single Element in a Sorted Array](Day-06/Problem-04/README.md)
+- Find the first feasible divisor · [1283. Find the Smallest Divisor Given a Threshold](Day-06/Problem-05/README.md)
+- Binary search on shipping capacity · [1011. Capacity To Ship Packages Within D Days](Day-06/Problem-06/README.md)
+- Find a distance by counting pairs · [719. Find K-th Smallest Pair Distance](Day-06/Problem-07/README.md)
