@@ -90,3 +90,13 @@
 - Find the first feasible divisor · [1283. Find the Smallest Divisor Given a Threshold](Day-06/Problem-05/README.md)
 - Binary search on shipping capacity · [1011. Capacity To Ship Packages Within D Days](Day-06/Problem-06/README.md)
 - Find a distance by counting pairs · [719. Find K-th Smallest Pair Distance](Day-06/Problem-07/README.md)
+
+## Day 07 sorting and interval patterns
+
+- Counting sort with a custom order · [1122. Relative Sort Array](Day-07/Problem-01/README.md)
+- Closed-interval overlap · [2446. Determine if Two Events Have Conflict](Day-07/Problem-02/README.md)
+- Merge by increasing start · [56. Merge Intervals](Day-07/Problem-03/README.md)
+- Insert into sorted intervals · [57. Insert Interval](Day-07/Problem-04/README.md)
+- Earliest-finish scheduling · [435. Non-overlapping Intervals](Day-07/Problem-05/README.md)
+- Two-pointer intersection · [986. Interval List Intersections](Day-07/Problem-06/README.md)
+- Offline query sweep with a min-heap · [1851. Minimum Interval to Include Each Query](Day-07/Problem-07/README.md)

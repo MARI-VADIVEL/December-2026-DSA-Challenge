@@ -46,6 +46,7 @@ problem_id,title,difficulty,slug,evidence
 70,Climbing Stairs,Easy,climbing-stairs,December 1 accepted export
 71,Simplify Path,Medium,simplify-path,December 1 accepted export
 72,Edit Distance,Medium,edit-distance,December 1 accepted export
+74,Search a 2D Matrix,Medium,search-a-2d-matrix,https://leetcode.com/submissions/detail/2211157315/
 75,Sort Colors,Medium,sort-colors,December 1 accepted export
 77,Combinations,Medium,combinations,December 1 accepted export
 78,Subsets,Medium,subsets,December 1 accepted export
@@ -148,6 +149,7 @@ problem_id,title,difficulty,slug,evidence
 347,Top K Frequent Elements,Medium,top-k-frequent-elements,December 1 accepted export
 349,Intersection of Two Arrays,Easy,intersection-of-two-arrays,December 1 accepted export
 350,Intersection of Two Arrays II,Easy,intersection-of-two-arrays-ii,December 1 accepted export
+367,Valid Perfect Square,Easy,valid-perfect-square,https://leetcode.com/submissions/detail/2211156939/
 368,Largest Divisible Subset,Medium,largest-divisible-subset,December 1 accepted export
 371,Sum of Two Integers,Medium,sum-of-two-integers,December 1 accepted export
 374,Guess Number Higher or Lower,Easy,guess-number-higher-or-lower,December 1 accepted export
@@ -189,6 +191,7 @@ problem_id,title,difficulty,slug,evidence
 513,Find Bottom Left Tree Value,Medium,find-bottom-left-tree-value,December 1 accepted export
 518,Coin Change II,Medium,coin-change-ii,December 1 accepted export
 520,Detect Capital,Easy,detect-capital,December 1 accepted export
+540,Single Element in a Sorted Array,Medium,single-element-in-a-sorted-array,https://leetcode.com/submissions/detail/2211158068/
 541,Reverse String II,Easy,reverse-string-ii,December 1 accepted export
 556,Next Greater Element III,Medium,next-greater-element-iii,December 1 accepted export
 557,Reverse Words in a String III,Easy,reverse-words-in-a-string-iii,December 1 accepted export
@@ -216,6 +219,7 @@ problem_id,title,difficulty,slug,evidence
 709,To Lower Case,Easy,to-lower-case,December 1 accepted export
 712,Minimum ASCII Delete Sum for Two Strings,Medium,minimum-ascii-delete-sum-for-two-strings,December 1 accepted export
 713,Subarray Product Less Than K,Medium,subarray-product-less-than-k,December 1 accepted export
+719,Find K-th Smallest Pair Distance,Hard,find-k-th-smallest-pair-distance,https://leetcode.com/submissions/detail/2211545322/
 724,Find Pivot Index,Easy,find-pivot-index,December 1 accepted export
 728,Self Dividing Numbers,Easy,self-dividing-numbers,December 1 accepted export
 735,Asteroid Collision,Medium,asteroid-collision,December 1 accepted export
@@ -264,6 +268,7 @@ problem_id,title,difficulty,slug,evidence
 1004,Max Consecutive Ones III,Medium,max-consecutive-ones-iii,December 1 accepted export
 1005,Maximize Sum Of Array After K Negations,Easy,maximize-sum-of-array-after-k-negations,December 1 accepted export
 1009,Complement of Base 10 Integer,Easy,complement-of-base-10-integer,December 1 accepted export
+1011,Capacity To Ship Packages Within D Days,Medium,capacity-to-ship-packages-within-d-days,https://leetcode.com/submissions/detail/2211158684/
 1013,Partition Array Into Three Parts With Equal Sum,Easy,partition-array-into-three-parts-with-equal-sum,December 1 accepted export
 1021,Remove Outermost Parentheses,Easy,remove-outermost-parentheses,December 1 accepted export
 1022,Sum of Root To Leaf Binary Numbers,Easy,sum-of-root-to-leaf-binary-numbers,December 1 accepted export
@@ -282,6 +287,7 @@ problem_id,title,difficulty,slug,evidence
 1203,Sort Items by Groups Respecting Dependencies,Hard,sort-items-by-groups-respecting-dependencies,https://leetcode.com/submissions/detail/2208492593/
 1207,Unique Number of Occurrences,Easy,unique-number-of-occurrences,December 1 accepted export
 1208,Get Equal Substrings Within Budget,Medium,get-equal-substrings-within-budget,December 1 accepted export
+1283,Find the Smallest Divisor Given a Threshold,Medium,find-the-smallest-divisor-given-a-threshold,https://leetcode.com/submissions/detail/2211158276/
 1310,XOR Queries of a Subarray,Medium,xor-queries-of-a-subarray,https://leetcode.com/submissions/detail/2210665744/
 1323,Maximum 69 Number,Easy,maximum-69-number,December 1 accepted export
 1329,Sort the Matrix Diagonally,Medium,sort-the-matrix-diagonally,December 1 accepted export
@@ -347,6 +353,7 @@ problem_id,title,difficulty,slug,evidence
 2006,Count Number of Pairs With Absolute Difference K,Easy,count-number-of-pairs-with-absolute-difference-k,December 1 accepted export
 2032,Two Out of Three,Easy,two-out-of-three,December 1 accepted export
 2062,Count Vowel Substrings of a String,Easy,count-vowel-substrings-of-a-string,December 1 accepted export
+2086,Minimum Number of Food Buckets to Feed the Hamsters,Medium,minimum-number-of-food-buckets-to-feed-the-hamsters,https://leetcode.com/submissions/detail/2211155498/
 2089,Find Target Indices After Sorting Array,Easy,find-target-indices-after-sorting-array,December 1 accepted export
 2094,Finding 3-Digit Even Numbers,Easy,finding-3-digit-even-numbers,December 1 accepted export
 2097,Valid Arrangement of Pairs,Hard,valid-arrangement-of-pairs,https://leetcode.com/submissions/detail/2210664885/
@@ -378,6 +385,7 @@ problem_id,title,difficulty,slug,evidence
 2472,Maximum Number of Non-overlapping Palindrome Substrings,Hard,maximum-number-of-non-overlapping-palindrome-substrings,December 1 accepted export
 2483,Minimum Penalty for a Shop,Medium,minimum-penalty-for-a-shop,December 1 accepted export
 2520,Count the Digits That Divide a Number,Easy,count-the-digits-that-divide-a-number,December 1 accepted export
+2529,Maximum Count of Positive Integer and Negative Integer,Easy,maximum-count-of-positive-integer-and-negative-integer,https://leetcode.com/submissions/detail/2211156520/
 2540,Minimum Common Value,Easy,minimum-common-value,December 1 accepted export
 2566,Maximum Difference by Remapping a Digit,Easy,maximum-difference-by-remapping-a-digit,December 1 accepted export
 2574,Left and Right Sum Differences,Easy,left-and-right-sum-differences,https://leetcode.com/submissions/detail/2210665457/

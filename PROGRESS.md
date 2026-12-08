@@ -1,8 +1,8 @@
 # Progress
 
-**Challenge accepted: 22 / 210 (10.48%).** Assigned: 35 across Days 01–05. Day 02 opened early on Dec 2. Study time unreported. All 35 primary reference solutions are AI-assisted references. Setup commits are tracked separately in the repository history.
+**Challenge accepted: 29 / 210 (13.81%).** Assigned: 49 across Days 01–07. Day 02 opened early on Dec 2. Study time unreported. All 49 primary reference solutions are AI-assisted references. Setup commits are tracked separately in the repository history.
 
-Use [Progress.csv](Progress.csv) for per-problem records and [Problem-Index.md](Problem-Index.md) for the assignment history.
+Use [Progress.csv](Progress.csv) for confirmed submission records and [Problem-Index.md](Problem-Index.md) for the assignment history.
 
 Record the judge verdict independently so revision status preserves accepted counts.
 
@@ -19,3 +19,5 @@ December 5 evening: six additional verified accepts complete the Day 03 two-poin
 December 6: [Day 05](Day-05/README.md) covers prefix sums, cancellation and prefix frequencies.
 
 December 6 evening: six verified prefix-sum acceptances bring the challenge total to 22. [Submission evidence](Day-05/Daily-Overview.md#december-6-evening-review).
+
+December 7: seven verified binary-search acceptances. December 8: [sorting and intervals](Day-07/README.md) and [weekly interview assessment](Weekly-Reviews/Week-01.md). The reconciled solved list contains 461 unique problems.
