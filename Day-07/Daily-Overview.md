@@ -1,16 +1,5 @@
-# Daily overview
+# December 8 practice
 
-| Metric | Value |
-|---|---|
-| Assigned | 0 |
-| Completed | Pending |
-| Accepted | 0 |
-| Pending IDs | None assigned |
-| Difficulty mix | Pending |
-| Study minutes | Unreported |
-| Verified commits | 0 |
-| Accepted / 210 | 0% |
+Seven exercises: two Easy, four Medium and one Hard. The planned practice time is 195 minutes. Begin with ordering and endpoint comparisons, then merge, insert, schedule and intersect intervals. Finish by processing many queries in sorted order.
 
-## Topics and weak areas
-
-## Interview revision and next session
+Use #435 for the timed assessment. Write the rule for touching endpoints before opening the hints. After the attempt, explain why choosing the earliest finish preserves future options.
