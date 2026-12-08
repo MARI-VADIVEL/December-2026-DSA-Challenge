@@ -36,6 +36,7 @@ problem_id,title,difficulty,slug,evidence
 47,Permutations II,Medium,permutations-ii,December 1 accepted export
 49,Group Anagrams,Medium,group-anagrams,December 1 accepted export
 53,Maximum Subarray,Medium,maximum-subarray,December 1 accepted export
+56,Merge Intervals,Medium,merge-intervals,https://leetcode.com/submissions/detail/2211941288/
 58,Length of Last Word,Easy,length-of-last-word,December 1 accepted export
 61,Rotate List,Medium,rotate-list,December 1 accepted export
 62,Unique Paths,Medium,unique-paths,https://leetcode.com/submissions/detail/2208498227/
@@ -278,6 +279,7 @@ problem_id,title,difficulty,slug,evidence
 1047,Remove All Adjacent Duplicates In String,Easy,remove-all-adjacent-duplicates-in-string,December 1 accepted export
 1074,Number of Submatrices That Sum to Target,Hard,number-of-submatrices-that-sum-to-target,https://leetcode.com/submissions/detail/2210667109/
 1089,Duplicate Zeros,Easy,duplicate-zeros,December 1 accepted export
+1122,Relative Sort Array,Easy,relative-sort-array,https://leetcode.com/submissions/detail/2211924850/
 1154,Day of the Year,Easy,day-of-the-year,December 1 accepted export
 1161,Maximum Level Sum of a Binary Tree,Medium,maximum-level-sum-of-a-binary-tree,December 1 accepted export
 1189,Maximum Number of Balloons,Easy,maximum-number-of-balloons,December 1 accepted export
@@ -366,6 +368,7 @@ problem_id,title,difficulty,slug,evidence
 2206,Divide Array Into Equal Pairs,Easy,divide-array-into-equal-pairs,December 1 accepted export
 2215,Find the Difference of Two Arrays,Easy,find-the-difference-of-two-arrays,December 1 accepted export
 2235,Add Two Integers,Easy,add-two-integers,December 1 accepted export
+2256,Minimum Average Difference,Medium,minimum-average-difference,https://leetcode.com/submissions/detail/2211927853/
 2265,Count Nodes Equal to Average of Subtree,Medium,count-nodes-equal-to-average-of-subtree,December 1 accepted export
 2270,Number of Ways to Split Array,Medium,number-of-ways-to-split-array,https://leetcode.com/submissions/detail/2210666074/
 2283,Check if Number Has Equal Digit Count and Digit Value,Easy,check-if-number-has-equal-digit-count-and-digit-value,https://leetcode.com/submissions/detail/2207934211/
@@ -381,6 +384,7 @@ problem_id,title,difficulty,slug,evidence
 2413,Smallest Even Multiple,Easy,smallest-even-multiple,December 1 accepted export
 2427,Number of Common Factors,Easy,number-of-common-factors,December 1 accepted export
 2441,Largest Positive Integer That Exists With Its Negative,Easy,largest-positive-integer-that-exists-with-its-negative,https://leetcode.com/submissions/detail/2208629582/
+2446,Determine if Two Events Have Conflict,Easy,determine-if-two-events-have-conflict,https://leetcode.com/submissions/detail/2211934815/
 2465,Number of Distinct Averages,Easy,number-of-distinct-averages,December 1 accepted export
 2472,Maximum Number of Non-overlapping Palindrome Substrings,Hard,maximum-number-of-non-overlapping-palindrome-substrings,December 1 accepted export
 2483,Minimum Penalty for a Shop,Medium,minimum-penalty-for-a-shop,December 1 accepted export
