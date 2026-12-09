@@ -1,16 +1,5 @@
-# Daily overview
+# Linked-list practice
 
-| Metric | Value |
-|---|---|
-| Assigned | 0 |
-| Completed | Pending |
-| Accepted | 0 |
-| Pending IDs | None assigned |
-| Difficulty mix | Pending |
-| Study minutes | Unreported |
-| Verified commits | 0 |
-| Accepted / 210 | 0% |
+Start by walking a list and comparing node identities. Then use two speeds to locate a middle node, split a chain stably, reverse a segment and locate symmetric positions. Finish by merging several sorted chains with a heap. The seven timeboxes total 195 minutes.
 
-## Topics and weak areas
-
-## Interview revision and next session
+Use #92 for the timed reversal exercise. Draw the predecessor, the original first node of the segment and the untouched suffix before moving a link.
