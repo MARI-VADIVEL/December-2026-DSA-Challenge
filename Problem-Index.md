@@ -53,3 +53,10 @@
 | 07 | [#1851 Minimum Interval to Include Each Query](Day-07/Problem-07/README.md) | Hard |
 
 [Confirmed submissions](Progress.csv) · [Historical sample](Solved-Baseline.csv)
+| 08 | [#1290 Convert Binary Number in a Linked List to Integer](Day-08/Problem-01/README.md) | Easy |
+| 08 | [#160 Intersection of Two Linked Lists](Day-08/Problem-02/README.md) | Easy |
+| 08 | [#2095 Delete the Middle Node of a Linked List](Day-08/Problem-03/README.md) | Medium |
+| 08 | [#86 Partition List](Day-08/Problem-04/README.md) | Medium |
+| 08 | [#92 Reverse Linked List II](Day-08/Problem-05/README.md) | Medium |
+| 08 | [#1721 Swapping Nodes in a Linked List](Day-08/Problem-06/README.md) | Medium |
+| 08 | [#23 Merge k Sorted Lists](Day-08/Problem-07/README.md) | Hard |

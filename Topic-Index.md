@@ -100,3 +100,13 @@
 - Earliest-finish scheduling · [435. Non-overlapping Intervals](Day-07/Problem-05/README.md)
 - Two-pointer intersection · [986. Interval List Intersections](Day-07/Problem-06/README.md)
 - Offline query sweep with a min-heap · [1851. Minimum Interval to Include Each Query](Day-07/Problem-07/README.md)
+
+## Day 08 linked-list patterns
+
+- Binary accumulation · [#1290 Convert Binary Number in a Linked List to Integer](Day-08/Problem-01/README.md)
+- Pointer switching · [#160 Intersection of Two Linked Lists](Day-08/Problem-02/README.md)
+- Fast and slow pointers · [#2095 Delete the Middle Node of a Linked List](Day-08/Problem-03/README.md)
+- Stable partition with dummy heads · [#86 Partition List](Day-08/Problem-04/README.md)
+- In-place sublist reversal · [#92 Reverse Linked List II](Day-08/Problem-05/README.md)
+- Fixed pointer gap · [#1721 Swapping Nodes in a Linked List](Day-08/Problem-06/README.md)
+- K-way merge with a min-heap · [#23 Merge k Sorted Lists](Day-08/Problem-07/README.md)
