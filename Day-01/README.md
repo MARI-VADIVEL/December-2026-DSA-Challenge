@@ -1,5 +1,7 @@
 # Day 01 · December 2, 2026
 
+Choose any five exercises below for this day. The other two are optional practice.
+
 Arrays and hashing · Prepared December 1. Open each prompt first. Expand hints only when needed.
 
 | # | Problem | Pattern | Level | Minutes |

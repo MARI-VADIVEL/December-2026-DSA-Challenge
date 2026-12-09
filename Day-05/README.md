@@ -1,5 +1,7 @@
 # December 6 · Prefix sums
 
+Choose any five exercises below for this day. The other two are optional practice.
+
 | Practice prompt | Pattern | Difficulty | Minutes |
 |---|---|---|---:|
 | [1732. Find the Highest Altitude](Problem-01/README.md) | Running maximum of prefix sums | Easy | 15 |

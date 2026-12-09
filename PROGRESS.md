@@ -1,6 +1,6 @@
 # Challenge progress
 
-**32 unique challenge problems accepted out of 210 (15.24%).** The first eight sessions cover 56 assignments. The December 8 LeetCode reconciliation contains 465 unique solved problems.
+**25/150 toward the five-per-day goal (16.67%).** Across the first eight published sets, 32 distinct assignments have confirmed acceptances. This includes 7 additional solves beyond the five-per-day target. The December 8 LeetCode reconciliation contains 465 unique solved problems.
 
 [Confirmed submissions](Progress.csv) · [Assignment history](Problem-Index.md) · [Solved-problem database](Solved-Problems.csv) · [Week 1 assessment](Weekly-Reviews/Week-01.md)
 

@@ -1,16 +1,7 @@
 # Daily overview
 
-| Metric | Value |
-|---|---|
-| Assigned | 0 |
-| Completed | Pending |
-| Accepted | 0 |
-| Pending IDs | None assigned |
-| Difficulty mix | Pending |
-| Study minutes | Unreported |
-| Verified commits | 0 |
-| Accepted / 210 | 0% |
+Daily target: five new exercises.
 
-## Topics and weak areas
+## Topics and interview revision
 
-## Interview revision and next session
+## Confirmed milestones

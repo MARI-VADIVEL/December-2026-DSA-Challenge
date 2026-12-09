@@ -1,5 +1,7 @@
 # December 8 · Sorting and intervals
 
+Choose any five exercises below for this day. The other two are optional practice.
+
 | Practice prompt | Pattern | Level | Minutes |
 |---|---|---|---:|
 | [1122. Relative Sort Array](Problem-01/README.md) | Counting sort with a custom order | Easy | 15 |

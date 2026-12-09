@@ -1,5 +1,7 @@
 # Day 03 · Two pointers · December 4
 
+Choose any five exercises below for this day. The other two are optional practice.
+
 | Assignment | Difficulty | Pattern | Minutes |
 |---|---|---|---:|
 | [2000. Reverse Prefix of Word](Problem-01/README.md) | Easy | Reverse a bounded prefix | 15 |

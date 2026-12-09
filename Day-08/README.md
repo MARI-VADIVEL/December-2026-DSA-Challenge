@@ -1,5 +1,7 @@
 # Day 08 · December 9 · Linked lists
 
+Choose any five exercises below for this day. The other two are optional practice.
+
 | Problem | Difficulty | Pattern | Timebox |
 |---|---|---|---|
 | [#1290 Convert Binary Number in a Linked List to Integer](Problem-01/README.md) | Easy | Binary accumulation | 15 min |

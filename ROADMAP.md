@@ -1,5 +1,7 @@
 # 30-day roadmap
 
+Aim for five new problems per day for all 30 days (150 total). For Days 01–08, choose any five from each published set. The other two are optional.
+
 Public baseline: 218 Easy, 167 Medium, 35 Hard. Tagged solve counts include Array 228, String 122, Hash Table 104, Sorting 65, DP 48, Binary Search 47 and Backtracking 17. Tags overlap. They show exposure, and timed sessions will measure proficiency. Start with a short diagnostic on familiar topics, then focus on window shrinking, boundary updates and deque invariants. Practice recursive state before tree traversal, graph traversal before dependencies, and one-dimensional DP before higher-dimensional state.
 
 | Day | Date (IST) | Focus | Interview skill |

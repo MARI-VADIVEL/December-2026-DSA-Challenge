@@ -1,5 +1,7 @@
 # December 7 · Binary search
 
+Choose any five exercises below for this day. The other two are optional practice.
+
 | Practice prompt | Pattern | Difficulty | Minutes |
 |---|---|---|---:|
 | [2529. Maximum Count of Positive Integer and Negative Integer](Problem-01/README.md) | Find two lower bounds | Easy | 15 |

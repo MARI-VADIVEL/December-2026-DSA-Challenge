@@ -1,5 +1,7 @@
 # Day 02 · Strings
 
+Choose any five exercises below for this day. The other two are optional practice.
+
 Scheduled December 3. Started early December 2. Use the practice prompts first.
 
 | Problem | Pattern | Level | Minutes |

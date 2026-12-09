@@ -1,5 +1,7 @@
 # Day 04 · Sliding windows · December 5
 
+Choose any five exercises below for this day. The other two are optional practice.
+
 | Practice prompt | Pattern | Level | Minutes |
 |---|---|---|---:|
 | [2379. Minimum Recolors to Get K Consecutive Black Blocks](Problem-01/README.md) | Count within a fixed window | Easy | 15 |
