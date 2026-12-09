@@ -58,6 +58,8 @@ problem_id,title,difficulty,slug,evidence
 83,Remove Duplicates from Sorted List,Easy,remove-duplicates-from-sorted-list,December 1 accepted export
 84,Largest Rectangle in Histogram,Hard,largest-rectangle-in-histogram,December 1 accepted export
 85,Maximal Rectangle,Hard,maximal-rectangle,December 1 accepted export
+86,Partition List,Medium,partition-list,https://leetcode.com/submissions/detail/2212778685/
+92,Reverse Linked List II,Medium,reverse-linked-list-ii,https://leetcode.com/submissions/detail/2212778735/
 93,Restore IP Addresses,Medium,restore-ip-addresses,December 1 accepted export
 94,Binary Tree Inorder Traversal,Easy,binary-tree-inorder-traversal,December 1 accepted export
 97,Interleaving String,Medium,interleaving-string,December 1 accepted export
@@ -92,6 +94,7 @@ problem_id,title,difficulty,slug,evidence
 152,Maximum Product Subarray,Medium,maximum-product-subarray,December 1 accepted export
 153,Find Minimum in Rotated Sorted Array,Medium,find-minimum-in-rotated-sorted-array,December 1 accepted export
 154,Find Minimum in Rotated Sorted Array II,Hard,find-minimum-in-rotated-sorted-array-ii,December 1 accepted export
+160,Intersection of Two Linked Lists,Easy,intersection-of-two-linked-lists,https://leetcode.com/submissions/detail/2212778562/
 162,Find Peak Element,Medium,find-peak-element,December 1 accepted export
 165,Compare Version Numbers,Medium,compare-version-numbers,December 1 accepted export
 166,Fraction to Recurring Decimal,Medium,fraction-to-recurring-decimal,December 1 accepted export
@@ -290,6 +293,7 @@ problem_id,title,difficulty,slug,evidence
 1207,Unique Number of Occurrences,Easy,unique-number-of-occurrences,December 1 accepted export
 1208,Get Equal Substrings Within Budget,Medium,get-equal-substrings-within-budget,December 1 accepted export
 1283,Find the Smallest Divisor Given a Threshold,Medium,find-the-smallest-divisor-given-a-threshold,https://leetcode.com/submissions/detail/2211158276/
+1290,Convert Binary Number in a Linked List to Integer,Easy,convert-binary-number-in-a-linked-list-to-integer,https://leetcode.com/submissions/detail/2212778421/
 1310,XOR Queries of a Subarray,Medium,xor-queries-of-a-subarray,https://leetcode.com/submissions/detail/2210665744/
 1323,Maximum 69 Number,Easy,maximum-69-number,December 1 accepted export
 1329,Sort the Matrix Diagonally,Medium,sort-the-matrix-diagonally,December 1 accepted export
@@ -358,6 +362,7 @@ problem_id,title,difficulty,slug,evidence
 2086,Minimum Number of Food Buckets to Feed the Hamsters,Medium,minimum-number-of-food-buckets-to-feed-the-hamsters,https://leetcode.com/submissions/detail/2211155498/
 2089,Find Target Indices After Sorting Array,Easy,find-target-indices-after-sorting-array,December 1 accepted export
 2094,Finding 3-Digit Even Numbers,Easy,finding-3-digit-even-numbers,December 1 accepted export
+2095,Delete the Middle Node of a Linked List,Medium,delete-the-middle-node-of-a-linked-list,https://leetcode.com/submissions/detail/2212778628/
 2097,Valid Arrangement of Pairs,Hard,valid-arrangement-of-pairs,https://leetcode.com/submissions/detail/2210664885/
 2106,Maximum Fruits Harvested After at Most K Steps,Hard,maximum-fruits-harvested-after-at-most-k-steps,December 1 accepted export
 2108,Find First Palindromic String in the Array,Easy,find-first-palindromic-string-in-the-array,December 1 accepted export
@@ -373,6 +378,7 @@ problem_id,title,difficulty,slug,evidence
 2270,Number of Ways to Split Array,Medium,number-of-ways-to-split-array,https://leetcode.com/submissions/detail/2210666074/
 2283,Check if Number Has Equal Digit Count and Digit Value,Easy,check-if-number-has-equal-digit-count-and-digit-value,https://leetcode.com/submissions/detail/2207934211/
 2300,Successful Pairs of Spells and Potions,Medium,successful-pairs-of-spells-and-potions,December 1 accepted export
+2301,Match Substring After Replacement,Hard,match-substring-after-replacement,https://leetcode.com/submissions/detail/2212775754/
 2315,Count Asterisks,Easy,count-asterisks,December 1 accepted export
 2333,Minimum Sum of Squared Difference,Medium,minimum-sum-of-squared-difference,December 1 accepted export
 2335,Minimum Amount of Time to Fill Cups,Easy,minimum-amount-of-time-to-fill-cups,December 1 accepted export
