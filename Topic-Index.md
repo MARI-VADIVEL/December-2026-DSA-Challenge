@@ -110,3 +110,11 @@
 - In-place sublist reversal · [#92 Reverse Linked List II](Day-08/Problem-05/README.md)
 - Fixed pointer gap · [#1721 Swapping Nodes in a Linked List](Day-08/Problem-06/README.md)
 - K-way merge with a min-heap · [#23 Merge k Sorted Lists](Day-08/Problem-07/README.md)
+
+## Day 09 stacks
+
+- Adjacent-pair cancellation · [#1544 Make The String Great](Day-09/Problem-01/README.md)
+- Simulating push and pop · [#946 Validate Stack Sequences](Day-09/Problem-02/README.md)
+- Postfix expression evaluation · [#150 Evaluate Reverse Polish Notation](Day-09/Problem-03/README.md)
+- Stack of run lengths · [#1209 Remove All Adjacent Duplicates in String II](Day-09/Problem-04/README.md)
+- Unmatched-index boundaries · [#32 Longest Valid Parentheses](Day-09/Problem-05/README.md)
