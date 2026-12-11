@@ -261,6 +261,7 @@ problem_id,title,difficulty,slug,evidence
 901,Online Stock Span,Medium,online-stock-span,December 1 accepted export
 904,Fruit Into Baskets,Medium,fruit-into-baskets,December 1 accepted export
 905,Sort Array By Parity,Easy,sort-array-by-parity,https://leetcode.com/submissions/detail/2209931697/
+907,Sum of Subarray Minimums,Medium,sum-of-subarray-minimums,https://leetcode.com/submissions/detail/2214429322/
 912,Sort an Array,Medium,sort-an-array,December 1 accepted export
 917,Reverse Only Letters,Easy,reverse-only-letters,December 1 accepted export
 921,Minimum Add to Make Parentheses Valid,Medium,minimum-add-to-make-parentheses-valid,December 1 accepted export
@@ -269,6 +270,7 @@ problem_id,title,difficulty,slug,evidence
 946,Validate Stack Sequences,Medium,validate-stack-sequences,https://leetcode.com/submissions/detail/2213592502/
 947,Most Stones Removed with Same Row or Column,Medium,most-stones-removed-with-same-row-or-column,December 1 accepted export
 961,N-Repeated Element in Size 2N Array,Easy,n-repeated-element-in-size-2n-array,December 1 accepted export
+962,Maximum Width Ramp,Medium,maximum-width-ramp,https://leetcode.com/submissions/detail/2214368998/
 974,Subarray Sums Divisible by K,Medium,subarray-sums-divisible-by-k,https://leetcode.com/submissions/detail/2210666725/
 977,Squares of a Sorted Array,Easy,squares-of-a-sorted-array,December 1 accepted export
 1002,Find Common Characters,Easy,find-common-characters,December 1 accepted export
@@ -321,6 +323,7 @@ problem_id,title,difficulty,slug,evidence
 1461,Check If a String Contains All Binary Codes of Size K,Medium,check-if-a-string-contains-all-binary-codes-of-size-k,December 1 accepted export
 1464,Maximum Product of Two Elements in an Array,Easy,maximum-product-of-two-elements-in-an-array,December 1 accepted export
 1470,Shuffle the Array,Easy,shuffle-the-array,December 1 accepted export
+1475,Final Prices With a Special Discount in a Shop,Easy,final-prices-with-a-special-discount-in-a-shop,https://leetcode.com/submissions/detail/2214357618/
 1480,Running Sum of 1d Array,Easy,running-sum-of-1d-array,December 1 accepted export
 1488,Avoid Flood in The City,Medium,avoid-flood-in-the-city,December 1 accepted export
 1512,Number of Good Pairs,Easy,number-of-good-pairs,December 1 accepted export
@@ -338,6 +341,7 @@ problem_id,title,difficulty,slug,evidence
 1652,Defuse the Bomb,Easy,defuse-the-bomb,December 1 accepted export
 1653,Minimum Deletions to Make String Balanced,Medium,minimum-deletions-to-make-string-balanced,December 1 accepted export
 1672,Richest Customer Wealth,Easy,richest-customer-wealth,December 1 accepted export
+1673,Find the Most Competitive Subsequence,Medium,find-the-most-competitive-subsequence,https://leetcode.com/submissions/detail/2214428776/
 1680,Concatenation of Consecutive Binary Numbers,Medium,concatenation-of-consecutive-binary-numbers,December 1 accepted export
 1684,Count the Number of Consistent Strings,Easy,count-the-number-of-consistent-strings,December 1 accepted export
 1689,Partitioning Into Minimum Number Of Deci-Binary Numbers,Medium,partitioning-into-minimum-number-of-deci-binary-numbers,December 1 accepted export
@@ -476,3 +480,4 @@ problem_id,title,difficulty,slug,evidence
 3925,Concatenate Array With Reverse,Easy,concatenate-array-with-reverse,December 1 accepted export
 3942,Minimum Operations to Sort a Permutation,Medium,minimum-operations-to-sort-a-permutation,December 1 accepted export
 3945,Digit Frequency Score,Easy,digit-frequency-score,December 1 accepted export
+3983,Subsequence After One Replacement,Medium,subsequence-after-one-replacement,https://leetcode.com/submissions/detail/2214350984/

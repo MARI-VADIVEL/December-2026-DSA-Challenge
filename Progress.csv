@@ -41,3 +41,7 @@ date_ist,day,topic,problem_id,title,difficulty,learning_status,attempted,judge_v
 2026-12-10,09,Stacks,150,Evaluate Reverse Polish Notation,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2213598126/,Published code: AI-assisted reference,,,,Published,,,
 2026-12-10,09,Stacks,1209,Remove All Adjacent Duplicates in String II,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2213619470/,Published code: AI-assisted reference,,,,Published,,,
 2026-12-10,09,Stacks,32,Longest Valid Parentheses,Hard,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2213802045/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-11,10,Monotonic stacks,1475,Final Prices With a Special Discount in a Shop,Easy,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2214357618/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-11,10,Monotonic stacks,962,Maximum Width Ramp,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2214368998/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-11,10,Monotonic stacks,1673,Find the Most Competitive Subsequence,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2214428776/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-11,10,Monotonic stacks,907,Sum of Subarray Minimums,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2214429322/,Published code: AI-assisted reference,,,,Published,,,
