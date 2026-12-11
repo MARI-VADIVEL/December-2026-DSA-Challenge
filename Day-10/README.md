@@ -1,7 +1,13 @@
-# Day 10 · December 11, 2026
+# Day 10 · December 11 · Monotonic stacks
 
-**Monotonic stacks** · Next greater or smaller element and tie handling.
+| Exercise | Level | Pattern | Timebox |
+|---|---|---|---|
+| [#1475 Final Prices With a Special Discount in a Shop](Problem-01/README.md) | Easy | First smaller-or-equal price | 15 min |
+| [#962 Maximum Width Ramp](Problem-02/README.md) | Medium | Decreasing prefix minima | 30 min |
+| [#1673 Find the Most Competitive Subsequence](Problem-03/README.md) | Medium | Greedy stack with a length budget | 30 min |
+| [#907 Sum of Subarray Minimums](Problem-04/README.md) | Medium | Minimum contribution by boundaries | 30 min |
+| [#1944 Number of Visible People in a Queue](Problem-05/README.md) | Hard | Visible skyline and the first blocker | 45 min |
 
-Five exercises. Default mix: 1 Easy, 3 Medium and 1 Hard. Suggested timeboxes are 15, 30 and 45 minutes respectively.
+[Session overview](Daily-Overview.md) · [Interview drills](Interview-Notes.md)
 
-[Overview](Daily-Overview.md) · [Interview notes](Interview-Notes.md) · [Mistakes](Mistakes-and-Learnings.md)
+Run <code>sh Day-10/run_tests.sh</code> from the repository root with JDK 17 or newer.
