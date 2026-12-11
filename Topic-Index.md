@@ -118,3 +118,11 @@
 - Postfix expression evaluation · [#150 Evaluate Reverse Polish Notation](Day-09/Problem-03/README.md)
 - Stack of run lengths · [#1209 Remove All Adjacent Duplicates in String II](Day-09/Problem-04/README.md)
 - Unmatched-index boundaries · [#32 Longest Valid Parentheses](Day-09/Problem-05/README.md)
+
+## Day 10 monotonic stacks
+
+- First smaller-or-equal price · [#1475 Final Prices With a Special Discount in a Shop](Day-10/Problem-01/README.md)
+- Decreasing prefix minima · [#962 Maximum Width Ramp](Day-10/Problem-02/README.md)
+- Greedy stack with a length budget · [#1673 Find the Most Competitive Subsequence](Day-10/Problem-03/README.md)
+- Minimum contribution by boundaries · [#907 Sum of Subarray Minimums](Day-10/Problem-04/README.md)
+- Visible skyline and the first blocker · [#1944 Number of Visible People in a Queue](Day-10/Problem-05/README.md)
