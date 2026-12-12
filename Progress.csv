@@ -45,3 +45,8 @@ date_ist,day,topic,problem_id,title,difficulty,learning_status,attempted,judge_v
 2026-12-11,10,Monotonic stacks,962,Maximum Width Ramp,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2214368998/,Published code: AI-assisted reference,,,,Published,,,
 2026-12-11,10,Monotonic stacks,1673,Find the Most Competitive Subsequence,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2214428776/,Published code: AI-assisted reference,,,,Published,,,
 2026-12-11,10,Monotonic stacks,907,Sum of Subarray Minimums,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2214429322/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-12,11,Queues and deques,933,Number of Recent Calls,Easy,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2215480840/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-12,11,Queues and deques,622,Design Circular Queue,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2215481531/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-12,11,Queues and deques,649,Dota2 Senate,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2215481968/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-12,11,Queues and deques,1438,Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2215482538/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-12,11,Queues and deques,239,Sliding Window Maximum,Hard,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2215483133/,Published code: AI-assisted reference,,,,Published,,,

@@ -125,6 +125,7 @@ problem_id,title,difficulty,slug,evidence
 234,Palindrome Linked List,Easy,palindrome-linked-list,December 1 accepted export
 237,Delete Node in a Linked List,Medium,delete-node-in-a-linked-list,December 1 accepted export
 238,Product of Array Except Self,Medium,product-of-array-except-self,December 1 accepted export
+239,Sliding Window Maximum,Hard,sliding-window-maximum,https://leetcode.com/submissions/detail/2215483133/
 242,Valid Anagram,Easy,valid-anagram,December 1 accepted export
 257,Binary Tree Paths,Easy,binary-tree-paths,December 1 accepted export
 258,Add Digits,Easy,add-digits,December 1 accepted export
@@ -208,10 +209,12 @@ problem_id,title,difficulty,slug,evidence
 594,Longest Harmonious Subsequence,Easy,longest-harmonious-subsequence,December 1 accepted export
 599,Minimum Index Sum of Two Lists,Easy,minimum-index-sum-of-two-lists,December 1 accepted export
 621,Task Scheduler,Medium,task-scheduler,December 1 accepted export
+622,Design Circular Queue,Medium,design-circular-queue,https://leetcode.com/submissions/detail/2215481531/
 628,Maximum Product of Three Numbers,Easy,maximum-product-of-three-numbers,December 1 accepted export
 643,Maximum Average Subarray I,Easy,maximum-average-subarray-i,December 1 accepted export
 645,Set Mismatch,Easy,set-mismatch,December 1 accepted export
 648,Replace Words,Medium,replace-words,December 1 accepted export
+649,Dota2 Senate,Medium,dota2-senate,https://leetcode.com/submissions/detail/2215481968/
 667,Beautiful Arrangement II,Medium,beautiful-arrangement-ii,December 1 accepted export
 674,Longest Continuous Increasing Subsequence,Easy,longest-continuous-increasing-subsequence,December 1 accepted export
 678,Valid Parenthesis String,Medium,valid-parenthesis-string,December 1 accepted export
@@ -265,6 +268,7 @@ problem_id,title,difficulty,slug,evidence
 912,Sort an Array,Medium,sort-an-array,December 1 accepted export
 917,Reverse Only Letters,Easy,reverse-only-letters,December 1 accepted export
 921,Minimum Add to Make Parentheses Valid,Medium,minimum-add-to-make-parentheses-valid,December 1 accepted export
+933,Number of Recent Calls,Easy,number-of-recent-calls,https://leetcode.com/submissions/detail/2215480840/
 940,Distinct Subsequences II,Hard,distinct-subsequences-ii,December 1 accepted export
 942,DI String Match,Easy,di-string-match,December 1 accepted export
 946,Validate Stack Sequences,Medium,validate-stack-sequences,https://leetcode.com/submissions/detail/2213592502/
@@ -316,6 +320,7 @@ problem_id,title,difficulty,slug,evidence
 1404,Number of Steps to Reduce a Number in Binary Representation to One,Medium,number-of-steps-to-reduce-a-number-in-binary-representation-to-one,December 1 accepted export
 1410,HTML Entity Parser,Medium,html-entity-parser,https://leetcode.com/submissions/detail/2207942523/
 1411,Number of Ways to Paint N × 3 Grid,Hard,number-of-ways-to-paint-n-3-grid,December 1 accepted export
+1438,Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit,Medium,longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit,https://leetcode.com/submissions/detail/2215482538/
 1451,Rearrange Words in a Sentence,Medium,rearrange-words-in-a-sentence,December 1 accepted export
 1456,Maximum Number of Vowels in a Substring of Given Length,Medium,maximum-number-of-vowels-in-a-substring-of-given-length,December 1 accepted export
 1458,Max Dot Product of Two Subsequences,Hard,max-dot-product-of-two-subsequences,December 1 accepted export
@@ -466,6 +471,7 @@ problem_id,title,difficulty,slug,evidence
 3721,Longest Balanced Subarray II,Hard,longest-balanced-subarray-ii,December 1 accepted export
 3723,Maximize Sum of Squares of Digits,Medium,maximize-sum-of-squares-of-digits,December 1 accepted export
 3727,Maximum Alternating Sum of Squares,Medium,maximum-alternating-sum-of-squares,December 1 accepted export
+3732,Maximum Product of Three Elements After One Replacement,Medium,maximum-product-of-three-elements-after-one-replacement,https://leetcode.com/submissions/detail/2215277816/
 3760,Maximum Substrings With Distinct Start,Medium,maximum-substrings-with-distinct-start,December 1 accepted export
 3823,Reverse Letters Then Special Characters in a String,Easy,reverse-letters-then-special-characters-in-a-string,December 1 accepted export
 3828,Final Element After Subarray Deletions,Medium,final-element-after-subarray-deletions,December 1 accepted export
