@@ -126,3 +126,11 @@
 - Greedy stack with a length budget · [#1673 Find the Most Competitive Subsequence](Day-10/Problem-03/README.md)
 - Minimum contribution by boundaries · [#907 Sum of Subarray Minimums](Day-10/Problem-04/README.md)
 - Visible skyline and the first blocker · [#1944 Number of Visible People in a Queue](Day-10/Problem-05/README.md)
+
+## Day 11 queues and deques
+
+- FIFO timestamp expiry · [#933 Number of Recent Calls](Day-11/Problem-01/README.md)
+- Fixed-capacity ring buffer · [#622 Design Circular Queue](Day-11/Problem-02/README.md)
+- Two queues of future turns · [#649 Dota2 Senate](Day-11/Problem-03/README.md)
+- Variable window with min/max deques · [#1438 Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit](Day-11/Problem-04/README.md)
+- Fixed window with a decreasing deque · [#239 Sliding Window Maximum](Day-11/Problem-05/README.md)
