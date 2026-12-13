@@ -1,7 +1,13 @@
-# Day 12 · December 13, 2026
+# Day 12 · December 13 · Recursion
 
-**Recursion** · Base cases, call stacks and divide and conquer.
+| Problem | Difficulty | Pattern | Minutes |
+|---|---|---|---|
+| [#1863 Sum of All Subset XOR Totals](Problem-01/README.md) | Easy | Include or skip each value | 15 |
+| [#50 Pow(x, n)](Problem-02/README.md) | Medium | Exponentiation by squaring | 30 |
+| [#779 K-th Symbol in Grammar](Problem-03/README.md) | Medium | Parent and child parity | 30 |
+| [#390 Elimination Game](Problem-04/README.md) | Medium | Reflect a recursive subproblem | 30 |
+| [#3307 Find the K-th Character in String Game II](Problem-05/README.md) | Hard | Trace a doubled string backward | 45 |
 
-Five exercises. Default mix: 1 Easy, 3 Medium and 1 Hard. Suggested timeboxes are 15, 30 and 45 minutes respectively.
+[Daily overview](Daily-Overview.md) · [Interview notes](Interview-Notes.md)
 
-[Overview](Daily-Overview.md) · [Interview notes](Interview-Notes.md) · [Mistakes](Mistakes-and-Learnings.md)
+Run `sh Day-12/run_tests.sh` from the root with JDK 17 or newer.
