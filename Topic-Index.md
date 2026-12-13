@@ -134,3 +134,11 @@
 - Two queues of future turns · [#649 Dota2 Senate](Day-11/Problem-03/README.md)
 - Variable window with min/max deques · [#1438 Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit](Day-11/Problem-04/README.md)
 - Fixed window with a decreasing deque · [#239 Sliding Window Maximum](Day-11/Problem-05/README.md)
+
+## Day 12 recursion
+
+- Include or skip each value · [#1863 Sum of All Subset XOR Totals](Day-12/Problem-01/README.md)
+- Exponentiation by squaring · [#50 Pow(x, n)](Day-12/Problem-02/README.md)
+- Parent and child parity · [#779 K-th Symbol in Grammar](Day-12/Problem-03/README.md)
+- Reflect a recursive subproblem · [#390 Elimination Game](Day-12/Problem-04/README.md)
+- Trace a doubled string backward · [#3307 Find the K-th Character in String Game II](Day-12/Problem-05/README.md)

@@ -75,3 +75,8 @@
 | 11 | [#649 Dota2 Senate](Day-11/Problem-03/README.md) | Medium |
 | 11 | [#1438 Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit](Day-11/Problem-04/README.md) | Medium |
 | 11 | [#239 Sliding Window Maximum](Day-11/Problem-05/README.md) | Hard |
+| 12 | [#1863 Sum of All Subset XOR Totals](Day-12/Problem-01/README.md) | Easy |
+| 12 | [#50 Pow(x, n)](Day-12/Problem-02/README.md) | Medium |
+| 12 | [#779 K-th Symbol in Grammar](Day-12/Problem-03/README.md) | Medium |
+| 12 | [#390 Elimination Game](Day-12/Problem-04/README.md) | Medium |
+| 12 | [#3307 Find the K-th Character in String Game II](Day-12/Problem-05/README.md) | Hard |
