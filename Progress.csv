@@ -50,3 +50,8 @@ date_ist,day,topic,problem_id,title,difficulty,learning_status,attempted,judge_v
 2026-12-12,11,Queues and deques,649,Dota2 Senate,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2215481968/,Published code: AI-assisted reference,,,,Published,,,
 2026-12-12,11,Queues and deques,1438,Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2215482538/,Published code: AI-assisted reference,,,,Published,,,
 2026-12-12,11,Queues and deques,239,Sliding Window Maximum,Hard,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2215483133/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-13,12,Recursion,1863,Sum of All Subset XOR Totals,Easy,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2215887537/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-13,12,Recursion,50,"Pow(x, n)",Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2215892377/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-13,12,Recursion,779,K-th Symbol in Grammar,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2215892470/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-13,12,Recursion,390,Elimination Game,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2215892523/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-13,12,Recursion,3307,Find the K-th Character in String Game II,Hard,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2215892608/,Published code: AI-assisted reference,,,,Published,,,

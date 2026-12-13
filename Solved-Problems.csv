@@ -36,6 +36,7 @@ problem_id,title,difficulty,slug,evidence
 46,Permutations,Medium,permutations,December 1 accepted export
 47,Permutations II,Medium,permutations-ii,December 1 accepted export
 49,Group Anagrams,Medium,group-anagrams,December 1 accepted export
+50,"Pow(x, n)",Medium,powx-n,https://leetcode.com/submissions/detail/2215892377/
 53,Maximum Subarray,Medium,maximum-subarray,December 1 accepted export
 56,Merge Intervals,Medium,merge-intervals,https://leetcode.com/submissions/detail/2211941288/
 58,Length of Last Word,Easy,length-of-last-word,December 1 accepted export
@@ -165,6 +166,7 @@ problem_id,title,difficulty,slug,evidence
 383,Ransom Note,Easy,ransom-note,December 1 accepted export
 387,First Unique Character in a String,Easy,first-unique-character-in-a-string,December 1 accepted export
 389,Find the Difference,Easy,find-the-difference,December 1 accepted export
+390,Elimination Game,Medium,elimination-game,https://leetcode.com/submissions/detail/2215892523/
 392,Is Subsequence,Easy,is-subsequence,December 1 accepted export
 398,Random Pick Index,Medium,random-pick-index,December 1 accepted export
 399,Evaluate Division,Medium,evaluate-division,December 1 accepted export
@@ -240,6 +242,7 @@ problem_id,title,difficulty,slug,evidence
 762,Prime Number of Set Bits in Binary Representation,Easy,prime-number-of-set-bits-in-binary-representation,December 1 accepted export
 769,Max Chunks To Make Sorted,Medium,max-chunks-to-make-sorted,December 1 accepted export
 771,Jewels and Stones,Easy,jewels-and-stones,December 1 accepted export
+779,K-th Symbol in Grammar,Medium,k-th-symbol-in-grammar,https://leetcode.com/submissions/detail/2215892470/
 784,Letter Case Permutation,Medium,letter-case-permutation,December 1 accepted export
 786,K-th Smallest Prime Fraction,Medium,k-th-smallest-prime-fraction,December 1 accepted export
 799,Champagne Tower,Medium,champagne-tower,December 1 accepted export
@@ -359,7 +362,9 @@ problem_id,title,difficulty,slug,evidence
 1793,Maximum Score of a Good Subarray,Hard,maximum-score-of-a-good-subarray,December 1 accepted export
 1813,Sentence Similarity III,Medium,sentence-similarity-iii,https://leetcode.com/submissions/detail/2209932768/
 1822,Sign of the Product of an Array,Easy,sign-of-the-product-of-an-array,December 1 accepted export
+1844,Replace All Digits with Characters,Easy,replace-all-digits-with-characters,https://leetcode.com/submissions/detail/2215885004/
 1855,Maximum Distance Between a Pair of Values,Medium,maximum-distance-between-a-pair-of-values,https://leetcode.com/submissions/detail/2209932092/
+1863,Sum of All Subset XOR Totals,Easy,sum-of-all-subset-xor-totals,https://leetcode.com/submissions/detail/2215887537/
 1869,Longer Contiguous Segments of Ones than Zeros,Easy,longer-contiguous-segments-of-ones-than-zeros,December 1 accepted export
 1876,Substrings of Size Three with Distinct Characters,Easy,substrings-of-size-three-with-distinct-characters,December 1 accepted export
 1877,Minimize Maximum Pair Sum in Array,Medium,minimize-maximum-pair-sum-in-array,December 1 accepted export
@@ -439,6 +444,7 @@ problem_id,title,difficulty,slug,evidence
 3289,The Two Sneaky Numbers of Digitville,Easy,the-two-sneaky-numbers-of-digitville,December 1 accepted export
 3300,Minimum Element After Replacement With Digit Sum,Easy,minimum-element-after-replacement-with-digit-sum,December 1 accepted export
 3304,Find the K-th Character in String Game I,Easy,find-the-k-th-character-in-string-game-i,December 1 accepted export
+3307,Find the K-th Character in String Game II,Hard,find-the-k-th-character-in-string-game-ii,https://leetcode.com/submissions/detail/2215892608/
 3315,Construct the Minimum Bitwise Array II,Medium,construct-the-minimum-bitwise-array-ii,December 1 accepted export
 3349,Adjacent Increasing Subarrays Detection I,Easy,adjacent-increasing-subarrays-detection-i,December 1 accepted export
 3379,Transformed Array,Easy,transformed-array,December 1 accepted export
