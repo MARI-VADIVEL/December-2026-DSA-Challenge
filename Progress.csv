@@ -55,3 +55,7 @@ date_ist,day,topic,problem_id,title,difficulty,learning_status,attempted,judge_v
 2026-12-13,12,Recursion,779,K-th Symbol in Grammar,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2215892470/,Published code: AI-assisted reference,,,,Published,,,
 2026-12-13,12,Recursion,390,Elimination Game,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2215892523/,Published code: AI-assisted reference,,,,Published,,,
 2026-12-13,12,Recursion,3307,Find the K-th Character in String Game II,Hard,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2215892608/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-14,13,Backtracking,589,N-ary Tree Preorder Traversal,Easy,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2216519711/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-14,13,Backtracking,90,Subsets II,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2216524125/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-14,13,Backtracking,1079,Letter Tile Possibilities,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2216562865/ https://leetcode.com/submissions/detail/2216567901/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-14,13,Backtracking,1219,Path with Maximum Gold,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2216563631/,Published code: AI-assisted reference,,,,Published,,,

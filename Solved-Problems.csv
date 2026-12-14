@@ -61,6 +61,7 @@ problem_id,title,difficulty,slug,evidence
 84,Largest Rectangle in Histogram,Hard,largest-rectangle-in-histogram,December 1 accepted export
 85,Maximal Rectangle,Hard,maximal-rectangle,December 1 accepted export
 86,Partition List,Medium,partition-list,https://leetcode.com/submissions/detail/2212778685/
+90,Subsets II,Medium,subsets-ii,https://leetcode.com/submissions/detail/2216524125/
 92,Reverse Linked List II,Medium,reverse-linked-list-ii,https://leetcode.com/submissions/detail/2212778735/
 93,Restore IP Addresses,Medium,restore-ip-addresses,December 1 accepted export
 94,Binary Tree Inorder Traversal,Easy,binary-tree-inorder-traversal,December 1 accepted export
@@ -208,6 +209,7 @@ problem_id,title,difficulty,slug,evidence
 567,Permutation in String,Medium,permutation-in-string,December 1 accepted export
 572,Subtree of Another Tree,Easy,subtree-of-another-tree,December 1 accepted export
 575,Distribute Candies,Easy,distribute-candies,December 1 accepted export
+589,N-ary Tree Preorder Traversal,Easy,n-ary-tree-preorder-traversal,https://leetcode.com/submissions/detail/2216519711/
 594,Longest Harmonious Subsequence,Easy,longest-harmonious-subsequence,December 1 accepted export
 599,Minimum Index Sum of Two Lists,Easy,minimum-index-sum-of-two-lists,December 1 accepted export
 621,Task Scheduler,Medium,task-scheduler,December 1 accepted export
@@ -293,6 +295,7 @@ problem_id,title,difficulty,slug,evidence
 1046,Last Stone Weight,Easy,last-stone-weight,December 1 accepted export
 1047,Remove All Adjacent Duplicates In String,Easy,remove-all-adjacent-duplicates-in-string,December 1 accepted export
 1074,Number of Submatrices That Sum to Target,Hard,number-of-submatrices-that-sum-to-target,https://leetcode.com/submissions/detail/2210667109/
+1079,Letter Tile Possibilities,Medium,letter-tile-possibilities,https://leetcode.com/submissions/detail/2216562865/
 1089,Duplicate Zeros,Easy,duplicate-zeros,December 1 accepted export
 1122,Relative Sort Array,Easy,relative-sort-array,https://leetcode.com/submissions/detail/2211924850/
 1154,Day of the Year,Easy,day-of-the-year,December 1 accepted export
@@ -305,6 +308,7 @@ problem_id,title,difficulty,slug,evidence
 1207,Unique Number of Occurrences,Easy,unique-number-of-occurrences,December 1 accepted export
 1208,Get Equal Substrings Within Budget,Medium,get-equal-substrings-within-budget,December 1 accepted export
 1209,Remove All Adjacent Duplicates in String II,Medium,remove-all-adjacent-duplicates-in-string-ii,https://leetcode.com/submissions/detail/2213619470/
+1219,Path with Maximum Gold,Medium,path-with-maximum-gold,https://leetcode.com/submissions/detail/2216563631/
 1283,Find the Smallest Divisor Given a Threshold,Medium,find-the-smallest-divisor-given-a-threshold,https://leetcode.com/submissions/detail/2211158276/
 1290,Convert Binary Number in a Linked List to Integer,Easy,convert-binary-number-in-a-linked-list-to-integer,https://leetcode.com/submissions/detail/2212778421/
 1310,XOR Queries of a Subarray,Medium,xor-queries-of-a-subarray,https://leetcode.com/submissions/detail/2210665744/
@@ -379,6 +383,7 @@ problem_id,title,difficulty,slug,evidence
 2032,Two Out of Three,Easy,two-out-of-three,December 1 accepted export
 2062,Count Vowel Substrings of a String,Easy,count-vowel-substrings-of-a-string,December 1 accepted export
 2086,Minimum Number of Food Buckets to Feed the Hamsters,Medium,minimum-number-of-food-buckets-to-feed-the-hamsters,https://leetcode.com/submissions/detail/2211155498/
+2088,Count Fertile Pyramids in a Land,Hard,count-fertile-pyramids-in-a-land,https://leetcode.com/submissions/detail/2216515615/
 2089,Find Target Indices After Sorting Array,Easy,find-target-indices-after-sorting-array,December 1 accepted export
 2094,Finding 3-Digit Even Numbers,Easy,finding-3-digit-even-numbers,December 1 accepted export
 2095,Delete the Middle Node of a Linked List,Medium,delete-the-middle-node-of-a-linked-list,https://leetcode.com/submissions/detail/2212778628/
