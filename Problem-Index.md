@@ -80,3 +80,8 @@
 | 12 | [#779 K-th Symbol in Grammar](Day-12/Problem-03/README.md) | Medium |
 | 12 | [#390 Elimination Game](Day-12/Problem-04/README.md) | Medium |
 | 12 | [#3307 Find the K-th Character in String Game II](Day-12/Problem-05/README.md) | Hard |
+| 13 | [#589 N-ary Tree Preorder Traversal](Day-13/Problem-01/README.md) | Easy |
+| 13 | [#90 Subsets II](Day-13/Problem-02/README.md) | Medium |
+| 13 | [#1079 Letter Tile Possibilities](Day-13/Problem-03/README.md) | Medium |
+| 13 | [#1219 Path with Maximum Gold](Day-13/Problem-04/README.md) | Medium |
+| 13 | [#52 N-Queens II](Day-13/Problem-05/README.md) | Hard |
