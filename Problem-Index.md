@@ -85,3 +85,8 @@
 | 13 | [#1079 Letter Tile Possibilities](Day-13/Problem-03/README.md) | Medium |
 | 13 | [#1219 Path with Maximum Gold](Day-13/Problem-04/README.md) | Medium |
 | 13 | [#52 N-Queens II](Day-13/Problem-05/README.md) | Hard |
+| 14 | [#543 Diameter of Binary Tree](Day-14/Problem-01/README.md) | Easy |
+| 14 | [#129 Sum Root to Leaf Numbers](Day-14/Problem-02/README.md) | Medium |
+| 14 | [#515 Find Largest Value in Each Tree Row](Day-14/Problem-03/README.md) | Medium |
+| 14 | [#199 Binary Tree Right Side View](Day-14/Problem-04/README.md) | Medium |
+| 14 | [#124 Binary Tree Maximum Path Sum](Day-14/Problem-05/README.md) | Hard |
