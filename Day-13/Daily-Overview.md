@@ -14,3 +14,7 @@ Budget 150 minutes. First trace the order of an ordinary DFS. For each later exe
 In Subsets II, equal values may appear together along one path. Skip equal candidates only when they compete for the same choice. In Path with Maximum Gold, restore a visited cell before a sibling branch runs so that each path can explore it independently.
 
 For December 15, trace the same binary tree using preorder DFS and level-order BFS. Predict the output before coding and record the time for each traversal separately.
+
+## December 15 follow-up
+
+[#52 N-Queens II](https://leetcode.com/submissions/detail/2217284891/) earned an accepted verdict on December 15 and counts toward its December 14 assignment set.

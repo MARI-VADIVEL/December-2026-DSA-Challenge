@@ -37,6 +37,7 @@ problem_id,title,difficulty,slug,evidence
 47,Permutations II,Medium,permutations-ii,December 1 accepted export
 49,Group Anagrams,Medium,group-anagrams,December 1 accepted export
 50,"Pow(x, n)",Medium,powx-n,https://leetcode.com/submissions/detail/2215892377/
+52,N-Queens II,Hard,n-queens-ii,https://leetcode.com/submissions/detail/2217284891/
 53,Maximum Subarray,Medium,maximum-subarray,December 1 accepted export
 56,Merge Intervals,Medium,merge-intervals,https://leetcode.com/submissions/detail/2211941288/
 58,Length of Last Word,Easy,length-of-last-word,December 1 accepted export
@@ -83,6 +84,7 @@ problem_id,title,difficulty,slug,evidence
 122,Best Time to Buy and Sell Stock II,Medium,best-time-to-buy-and-sell-stock-ii,December 1 accepted export
 125,Valid Palindrome,Easy,valid-palindrome,December 1 accepted export
 128,Longest Consecutive Sequence,Medium,longest-consecutive-sequence,December 1 accepted export
+129,Sum Root to Leaf Numbers,Medium,sum-root-to-leaf-numbers,https://leetcode.com/submissions/detail/2217294188/
 134,Gas Station,Medium,gas-station,December 1 accepted export
 135,Candy,Hard,candy,December 1 accepted export
 136,Single Number,Easy,single-number,December 1 accepted export
@@ -203,6 +205,7 @@ problem_id,title,difficulty,slug,evidence
 520,Detect Capital,Easy,detect-capital,December 1 accepted export
 540,Single Element in a Sorted Array,Medium,single-element-in-a-sorted-array,https://leetcode.com/submissions/detail/2211158068/
 541,Reverse String II,Easy,reverse-string-ii,December 1 accepted export
+543,Diameter of Binary Tree,Easy,diameter-of-binary-tree,https://leetcode.com/submissions/detail/2217286656/
 556,Next Greater Element III,Medium,next-greater-element-iii,December 1 accepted export
 557,Reverse Words in a String III,Easy,reverse-words-in-a-string-iii,December 1 accepted export
 560,Subarray Sum Equals K,Medium,subarray-sum-equals-k,December 1 accepted export
@@ -378,6 +381,7 @@ problem_id,title,difficulty,slug,evidence
 1941,Check if All Characters Have Equal Number of Occurrences,Easy,check-if-all-characters-have-equal-number-of-occurrences,https://leetcode.com/submissions/detail/2207933853/
 1980,Find Unique Binary String,Medium,find-unique-binary-string,December 1 accepted export
 1984,Minimum Difference Between Highest and Lowest of K Scores,Easy,minimum-difference-between-highest-and-lowest-of-k-scores,December 1 accepted export
+1992,Find All Groups of Farmland,Medium,find-all-groups-of-farmland,https://leetcode.com/submissions/detail/2217285100/
 2000,Reverse Prefix of Word,Easy,reverse-prefix-of-word,https://leetcode.com/submissions/detail/2209010172/
 2006,Count Number of Pairs With Absolute Difference K,Easy,count-number-of-pairs-with-absolute-difference-k,December 1 accepted export
 2032,Two Out of Three,Easy,two-out-of-three,December 1 accepted export

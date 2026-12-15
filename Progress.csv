@@ -59,3 +59,6 @@ date_ist,day,topic,problem_id,title,difficulty,learning_status,attempted,judge_v
 2026-12-14,13,Backtracking,90,Subsets II,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2216524125/,Published code: AI-assisted reference,,,,Published,,,
 2026-12-14,13,Backtracking,1079,Letter Tile Possibilities,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2216562865/ https://leetcode.com/submissions/detail/2216567901/,Published code: AI-assisted reference,,,,Published,,,
 2026-12-14,13,Backtracking,1219,Path with Maximum Gold,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2216563631/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-15,13,Backtracking,52,N-Queens II,Hard,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2217284891/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-15,14,Binary trees,543,Diameter of Binary Tree,Easy,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2217286656/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-15,14,Binary trees,129,Sum Root to Leaf Numbers,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2217294188/,Published code: AI-assisted reference,,,,Published,,,
