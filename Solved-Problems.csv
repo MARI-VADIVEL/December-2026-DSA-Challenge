@@ -82,6 +82,7 @@ problem_id,title,difficulty,slug,evidence
 120,Triangle,Medium,triangle,December 1 accepted export
 121,Best Time to Buy and Sell Stock,Easy,best-time-to-buy-and-sell-stock,December 1 accepted export
 122,Best Time to Buy and Sell Stock II,Medium,best-time-to-buy-and-sell-stock-ii,December 1 accepted export
+124,Binary Tree Maximum Path Sum,Hard,binary-tree-maximum-path-sum,https://leetcode.com/submissions/detail/2218081380/
 125,Valid Palindrome,Easy,valid-palindrome,December 1 accepted export
 128,Longest Consecutive Sequence,Medium,longest-consecutive-sequence,December 1 accepted export
 129,Sum Root to Leaf Numbers,Medium,sum-root-to-leaf-numbers,https://leetcode.com/submissions/detail/2217294188/
@@ -111,6 +112,7 @@ problem_id,title,difficulty,slug,evidence
 179,Largest Number,Medium,largest-number,December 1 accepted export
 189,Rotate Array,Medium,rotate-array,December 1 accepted export
 190,Reverse Bits,Easy,reverse-bits,December 1 accepted export
+199,Binary Tree Right Side View,Medium,binary-tree-right-side-view,https://leetcode.com/submissions/detail/2218080486/
 202,Happy Number,Easy,happy-number,December 1 accepted export
 203,Remove Linked List Elements,Easy,remove-linked-list-elements,December 1 accepted export
 204,Count Primes,Medium,count-primes,December 1 accepted export
@@ -201,6 +203,7 @@ problem_id,title,difficulty,slug,evidence
 503,Next Greater Element II,Medium,next-greater-element-ii,December 1 accepted export
 509,Fibonacci Number,Easy,fibonacci-number,December 1 accepted export
 513,Find Bottom Left Tree Value,Medium,find-bottom-left-tree-value,December 1 accepted export
+515,Find Largest Value in Each Tree Row,Medium,find-largest-value-in-each-tree-row,https://leetcode.com/submissions/detail/2218078444/
 518,Coin Change II,Medium,coin-change-ii,December 1 accepted export
 520,Detect Capital,Easy,detect-capital,December 1 accepted export
 540,Single Element in a Sorted Array,Medium,single-element-in-a-sorted-array,https://leetcode.com/submissions/detail/2211158068/
@@ -487,6 +490,7 @@ problem_id,title,difficulty,slug,evidence
 3723,Maximize Sum of Squares of Digits,Medium,maximize-sum-of-squares-of-digits,December 1 accepted export
 3727,Maximum Alternating Sum of Squares,Medium,maximum-alternating-sum-of-squares,December 1 accepted export
 3732,Maximum Product of Three Elements After One Replacement,Medium,maximum-product-of-three-elements-after-one-replacement,https://leetcode.com/submissions/detail/2215277816/
+3738,Longest Non-Decreasing Subarray After Replacing at Most One Element,Medium,longest-non-decreasing-subarray-after-replacing-at-most-one-element,https://leetcode.com/submissions/detail/2218065199/
 3760,Maximum Substrings With Distinct Start,Medium,maximum-substrings-with-distinct-start,December 1 accepted export
 3823,Reverse Letters Then Special Characters in a String,Easy,reverse-letters-then-special-characters-in-a-string,December 1 accepted export
 3828,Final Element After Subarray Deletions,Medium,final-element-after-subarray-deletions,December 1 accepted export
