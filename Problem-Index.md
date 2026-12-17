@@ -95,3 +95,8 @@
 | 15 | [#98 Validate Binary Search Tree](Day-15/Problem-03/README.md) | Medium |
 | 15 | [#230 Kth Smallest Element in a BST](Day-15/Problem-04/README.md) | Medium |
 | 15 | [#1373 Maximum Sum BST in Binary Tree](Day-15/Problem-05/README.md) | Hard |
+| 16 | [#703 Kth Largest Element in a Stream](Day-16/Problem-01/README.md) | Easy |
+| 16 | [#1845 Seat Reservation Manager](Day-16/Problem-02/README.md) | Medium |
+| 16 | [#1642 Furthest Building You Can Reach](Day-16/Problem-03/README.md) | Medium |
+| 16 | [#373 Find K Pairs with Smallest Sums](Day-16/Problem-04/README.md) | Medium |
+| 16 | [#295 Find Median from Data Stream](Day-16/Problem-05/README.md) | Hard |

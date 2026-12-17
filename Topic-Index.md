@@ -166,3 +166,11 @@
 - Propagate strict ancestor bounds · [#98 Validate Binary Search Tree](Day-15/Problem-03/README.md)
 - Stop inorder traversal at rank k · [#230 Kth Smallest Element in a BST](Day-15/Problem-04/README.md)
 - Summarize each subtree in postorder · [#1373 Maximum Sum BST in Binary Tree](Day-15/Problem-05/README.md)
+
+## Day 16 heaps and priority queues
+
+- Bounded min-heap · [#703 Kth Largest Element in a Stream](Day-16/Problem-01/README.md)
+- Recycle the smallest available seat · [#1845 Seat Reservation Manager](Day-16/Problem-02/README.md)
+- Reserve ladders for the largest climbs · [#1642 Furthest Building You Can Reach](Day-16/Problem-03/README.md)
+- Merge sorted pair-sum rows · [#373 Find K Pairs with Smallest Sums](Day-16/Problem-04/README.md)
+- Balance two heaps · [#295 Find Median from Data Stream](Day-16/Problem-05/README.md)
