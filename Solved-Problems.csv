@@ -234,6 +234,7 @@ problem_id,title,difficulty,slug,evidence
 693,Binary Number with Alternating Bits,Easy,binary-number-with-alternating-bits,December 1 accepted export
 696,Count Binary Substrings,Easy,count-binary-substrings,December 1 accepted export
 700,Search in a Binary Search Tree,Easy,search-in-a-binary-search-tree,December 1 accepted export
+703,Kth Largest Element in a Stream,Easy,kth-largest-element-in-a-stream,https://leetcode.com/submissions/detail/2218793040/
 704,Binary Search,Easy,binary-search,December 1 accepted export
 709,To Lower Case,Easy,to-lower-case,December 1 accepted export
 712,Minimum ASCII Delete Sum for Two Strings,Medium,minimum-ascii-delete-sum-for-two-strings,December 1 accepted export
@@ -356,6 +357,7 @@ problem_id,title,difficulty,slug,evidence
 1569,Number of Ways to Reorder Array to Get Same BST,Hard,number-of-ways-to-reorder-array-to-get-same-bst,December 1 accepted export
 1574,Shortest Subarray to be Removed to Make Array Sorted,Medium,shortest-subarray-to-be-removed-to-make-array-sorted,https://leetcode.com/submissions/detail/2209933887/
 1582,Special Positions in a Binary Matrix,Easy,special-positions-in-a-binary-matrix,December 1 accepted export
+1642,Furthest Building You Can Reach,Medium,furthest-building-you-can-reach,https://leetcode.com/submissions/detail/2218922367/
 1652,Defuse the Bomb,Easy,defuse-the-bomb,December 1 accepted export
 1653,Minimum Deletions to Make String Balanced,Medium,minimum-deletions-to-make-string-balanced,December 1 accepted export
 1672,Richest Customer Wealth,Easy,richest-customer-wealth,December 1 accepted export
@@ -373,6 +375,7 @@ problem_id,title,difficulty,slug,evidence
 1813,Sentence Similarity III,Medium,sentence-similarity-iii,https://leetcode.com/submissions/detail/2209932768/
 1822,Sign of the Product of an Array,Easy,sign-of-the-product-of-an-array,December 1 accepted export
 1844,Replace All Digits with Characters,Easy,replace-all-digits-with-characters,https://leetcode.com/submissions/detail/2215885004/
+1845,Seat Reservation Manager,Medium,seat-reservation-manager,https://leetcode.com/submissions/detail/2218795437/
 1855,Maximum Distance Between a Pair of Values,Medium,maximum-distance-between-a-pair-of-values,https://leetcode.com/submissions/detail/2209932092/
 1863,Sum of All Subset XOR Totals,Easy,sum-of-all-subset-xor-totals,https://leetcode.com/submissions/detail/2215887537/
 1869,Longer Contiguous Segments of Ones than Zeros,Easy,longer-contiguous-segments-of-ones-than-zeros,December 1 accepted export
@@ -497,6 +500,7 @@ problem_id,title,difficulty,slug,evidence
 3863,Minimum Operations to Sort a String,Medium,minimum-operations-to-sort-a-string,December 1 accepted export
 3870,Count Commas in Range,Easy,count-commas-in-range,December 1 accepted export
 3871,Count Commas in Range II,Medium,count-commas-in-range-ii,December 1 accepted export
+3872,Longest Arithmetic Sequence After Changing At Most One Element,Medium,longest-arithmetic-sequence-after-changing-at-most-one-element,https://leetcode.com/submissions/detail/2218787462/
 3875,Construct Uniform Parity Array I,Easy,construct-uniform-parity-array-i,December 1 accepted export
 3876,Construct Uniform Parity Array II,Medium,construct-uniform-parity-array-ii,December 1 accepted export
 3884,First Matching Character From Both Ends,Easy,first-matching-character-from-both-ends,https://leetcode.com/submissions/detail/2209017413/
