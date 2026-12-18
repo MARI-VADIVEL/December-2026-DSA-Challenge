@@ -68,3 +68,8 @@ date_ist,day,topic,problem_id,title,difficulty,learning_status,attempted,judge_v
 2026-12-17,16,Heaps and priority queues,703,Kth Largest Element in a Stream,Easy,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2218793040/,Published code: AI-assisted reference,,,,Published,,,
 2026-12-17,16,Heaps and priority queues,1845,Seat Reservation Manager,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2218795437/,Published code: AI-assisted reference,,,,Published,,,
 2026-12-17,16,Heaps and priority queues,1642,Furthest Building You Can Reach,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2218922367/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-18,17,Graph BFS and DFS,847,Shortest Path Visiting All Nodes,Hard,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2219876741/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-18,17,Graph BFS and DFS,785,Is Graph Bipartite?,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2219876439/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-18,17,Graph BFS and DFS,547,Number of Provinces,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2219876084/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-18,17,Graph BFS and DFS,841,Keys and Rooms,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2219685142/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-18,17,Graph BFS and DFS,463,Island Perimeter,Easy,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2219670643/,Published code: AI-assisted reference,,,,Published,,,

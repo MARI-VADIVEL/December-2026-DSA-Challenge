@@ -195,6 +195,7 @@ problem_id,title,difficulty,slug,evidence
 455,Assign Cookies,Easy,assign-cookies,December 1 accepted export
 459,Repeated Substring Pattern,Easy,repeated-substring-pattern,December 1 accepted export
 462,Minimum Moves to Equal Array Elements II,Medium,minimum-moves-to-equal-array-elements-ii,December 1 accepted export
+463,Island Perimeter,Easy,island-perimeter,https://leetcode.com/submissions/detail/2219670643/
 474,Ones and Zeroes,Medium,ones-and-zeroes,December 1 accepted export
 485,Max Consecutive Ones,Easy,max-consecutive-ones,December 1 accepted export
 492,Construct the Rectangle,Easy,construct-the-rectangle,December 1 accepted export
@@ -209,6 +210,7 @@ problem_id,title,difficulty,slug,evidence
 540,Single Element in a Sorted Array,Medium,single-element-in-a-sorted-array,https://leetcode.com/submissions/detail/2211158068/
 541,Reverse String II,Easy,reverse-string-ii,December 1 accepted export
 543,Diameter of Binary Tree,Easy,diameter-of-binary-tree,https://leetcode.com/submissions/detail/2217286656/
+547,Number of Provinces,Medium,number-of-provinces,https://leetcode.com/submissions/detail/2219876084/
 556,Next Greater Element III,Medium,next-greater-element-iii,December 1 accepted export
 557,Reverse Words in a String III,Easy,reverse-words-in-a-string-iii,December 1 accepted export
 560,Subarray Sum Equals K,Medium,subarray-sum-equals-k,December 1 accepted export
@@ -253,6 +255,7 @@ problem_id,title,difficulty,slug,evidence
 771,Jewels and Stones,Easy,jewels-and-stones,December 1 accepted export
 779,K-th Symbol in Grammar,Medium,k-th-symbol-in-grammar,https://leetcode.com/submissions/detail/2215892470/
 784,Letter Case Permutation,Medium,letter-case-permutation,December 1 accepted export
+785,Is Graph Bipartite?,Medium,is-graph-bipartite,https://leetcode.com/submissions/detail/2219876439/
 786,K-th Smallest Prime Fraction,Medium,k-th-smallest-prime-fraction,December 1 accepted export
 799,Champagne Tower,Medium,champagne-tower,December 1 accepted export
 804,Unique Morse Code Words,Easy,unique-morse-code-words,December 1 accepted export
@@ -261,6 +264,8 @@ problem_id,title,difficulty,slug,evidence
 824,Goat Latin,Easy,goat-latin,December 1 accepted export
 835,Image Overlap,Medium,image-overlap,December 1 accepted export
 836,Rectangle Overlap,Easy,rectangle-overlap,December 1 accepted export
+841,Keys and Rooms,Medium,keys-and-rooms,https://leetcode.com/submissions/detail/2219685142/
+847,Shortest Path Visiting All Nodes,Hard,shortest-path-visiting-all-nodes,https://leetcode.com/submissions/detail/2219876741/
 850,Rectangle Area II,Hard,rectangle-area-ii,December 1 accepted export
 852,Peak Index in a Mountain Array,Medium,peak-index-in-a-mountain-array,December 1 accepted export
 856,Score of Parentheses,Medium,score-of-parentheses,December 1 accepted export
@@ -467,6 +472,7 @@ problem_id,title,difficulty,slug,evidence
 3442,Maximum Difference Between Even and Odd Frequency I,Easy,maximum-difference-between-even-and-odd-frequency-i,December 1 accepted export
 3477,Fruits Into Baskets II,Easy,fruits-into-baskets-ii,December 1 accepted export
 3483,Unique 3-Digit Even Numbers,Easy,unique-3-digit-even-numbers,December 1 accepted export
+3500,Minimum Cost to Divide Array Into Subarrays,Hard,minimum-cost-to-divide-array-into-subarrays,https://leetcode.com/submissions/detail/2219596625/
 3507,Minimum Pair Removal to Sort Array I,Easy,minimum-pair-removal-to-sort-array-i,December 1 accepted export
 3510,Minimum Pair Removal to Sort Array II,Hard,minimum-pair-removal-to-sort-array-ii,December 1 accepted export
 3517,Smallest Palindromic Rearrangement I,Medium,smallest-palindromic-rearrangement-i,December 1 accepted export
