@@ -105,3 +105,8 @@
 | 17 | [#547 Number of Provinces](Day-17/Problem-03/README.md) | Medium |
 | 17 | [#785 Is Graph Bipartite?](Day-17/Problem-04/README.md) | Medium |
 | 17 | [#847 Shortest Path Visiting All Nodes](Day-17/Problem-05/README.md) | Hard |
+| 18 | [#1436 Destination City](Day-18/Problem-01/README.md) | Easy |
+| 18 | [#1557 Minimum Number of Vertices to Reach All Nodes](Day-18/Problem-02/README.md) | Medium |
+| 18 | [#207 Course Schedule](Day-18/Problem-03/README.md) | Medium |
+| 18 | [#802 Find Eventual Safe States](Day-18/Problem-04/README.md) | Medium |
+| 18 | [#2050 Parallel Courses III](Day-18/Problem-05/README.md) | Hard |

@@ -182,3 +182,11 @@
 - Connected components · [#547 Number of Provinces](Day-17/Problem-03/README.md)
 - Two-color BFS · [#785 Is Graph Bipartite?](Day-17/Problem-04/README.md)
 - Multi-source BFS with a visited mask · [#847 Shortest Path Visiting All Nodes](Day-17/Problem-05/README.md)
+
+## Day 18 · Topological sorting
+
+- Find a sink · [#1436 Destination City](Day-18/Problem-01/README.md)
+- Find DAG sources · [#1557 Minimum Number of Vertices to Reach All Nodes](Day-18/Problem-02/README.md)
+- Detect prerequisite cycles · [#207 Course Schedule](Day-18/Problem-03/README.md)
+- Eliminate terminal vertices · [#802 Find Eventual Safe States](Day-18/Problem-04/README.md)
+- Critical path in a DAG · [#2050 Parallel Courses III](Day-18/Problem-05/README.md)
