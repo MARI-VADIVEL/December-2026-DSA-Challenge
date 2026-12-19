@@ -339,6 +339,7 @@ problem_id,title,difficulty,slug,evidence
 1404,Number of Steps to Reduce a Number in Binary Representation to One,Medium,number-of-steps-to-reduce-a-number-in-binary-representation-to-one,December 1 accepted export
 1410,HTML Entity Parser,Medium,html-entity-parser,https://leetcode.com/submissions/detail/2207942523/
 1411,Number of Ways to Paint N × 3 Grid,Hard,number-of-ways-to-paint-n-3-grid,December 1 accepted export
+1436,Destination City,Easy,destination-city,https://leetcode.com/submissions/detail/2220233679/
 1438,Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit,Medium,longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit,https://leetcode.com/submissions/detail/2215482538/
 1451,Rearrange Words in a Sentence,Medium,rearrange-words-in-a-sentence,December 1 accepted export
 1456,Maximum Number of Vowels in a Substring of Given Length,Medium,maximum-number-of-vowels-in-a-substring-of-given-length,December 1 accepted export
@@ -359,6 +360,7 @@ problem_id,title,difficulty,slug,evidence
 1544,Make The String Great,Easy,make-the-string-great,https://leetcode.com/submissions/detail/2213579418/
 1545,Find Kth Bit in Nth Binary String,Medium,find-kth-bit-in-nth-binary-string,December 1 accepted export
 1550,Three Consecutive Odds,Easy,three-consecutive-odds,December 1 accepted export
+1557,Minimum Number of Vertices to Reach All Nodes,Medium,minimum-number-of-vertices-to-reach-all-nodes,https://leetcode.com/submissions/detail/2220481517/
 1569,Number of Ways to Reorder Array to Get Same BST,Hard,number-of-ways-to-reorder-array-to-get-same-bst,December 1 accepted export
 1574,Shortest Subarray to be Removed to Make Array Sorted,Medium,shortest-subarray-to-be-removed-to-make-array-sorted,https://leetcode.com/submissions/detail/2209933887/
 1582,Special Positions in a Binary Matrix,Easy,special-positions-in-a-binary-matrix,December 1 accepted export
@@ -390,6 +392,7 @@ problem_id,title,difficulty,slug,evidence
 1929,Concatenation of Array,Easy,concatenation-of-array,December 1 accepted export
 1935,Maximum Number of Words You Can Type,Easy,maximum-number-of-words-you-can-type,December 1 accepted export
 1941,Check if All Characters Have Equal Number of Occurrences,Easy,check-if-all-characters-have-equal-number-of-occurrences,https://leetcode.com/submissions/detail/2207933853/
+1961,Check If String Is a Prefix of Array,Easy,check-if-string-is-a-prefix-of-array,https://leetcode.com/submissions/detail/2220215409/
 1980,Find Unique Binary String,Medium,find-unique-binary-string,December 1 accepted export
 1984,Minimum Difference Between Highest and Lowest of K Scores,Easy,minimum-difference-between-highest-and-lowest-of-k-scores,December 1 accepted export
 1992,Find All Groups of Farmland,Medium,find-all-groups-of-farmland,https://leetcode.com/submissions/detail/2217285100/

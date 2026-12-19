@@ -73,3 +73,5 @@ date_ist,day,topic,problem_id,title,difficulty,learning_status,attempted,judge_v
 2026-12-18,17,Graph BFS and DFS,547,Number of Provinces,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2219876084/,Published code: AI-assisted reference,,,,Published,,,
 2026-12-18,17,Graph BFS and DFS,841,Keys and Rooms,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2219685142/,Published code: AI-assisted reference,,,,Published,,,
 2026-12-18,17,Graph BFS and DFS,463,Island Perimeter,Easy,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2219670643/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-19,18,Topological sorting,1436,Destination City,Easy,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2220233679/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-19,18,Topological sorting,1557,Minimum Number of Vertices to Reach All Nodes,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2220481517/,Published code: AI-assisted reference,,,,Published,,,
