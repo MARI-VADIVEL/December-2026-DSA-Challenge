@@ -75,3 +75,8 @@ date_ist,day,topic,problem_id,title,difficulty,learning_status,attempted,judge_v
 2026-12-18,17,Graph BFS and DFS,463,Island Perimeter,Easy,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2219670643/,Published code: AI-assisted reference,,,,Published,,,
 2026-12-19,18,Topological sorting,1436,Destination City,Easy,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2220233679/,Published code: AI-assisted reference,,,,Published,,,
 2026-12-19,18,Topological sorting,1557,Minimum Number of Vertices to Reach All Nodes,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2220481517/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-20,19,Union Find,1971,Find if Path Exists in Graph,Easy,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2221093578/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-20,19,Union Find,684,Redundant Connection,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2221102222/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-20,19,Union Find,1319,Number of Operations to Make Network Connected,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2221109660/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-20,19,Union Find,990,Satisfiability of Equality Equations,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2221124228/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-20,19,Union Find,1579,Remove Max Number of Edges to Keep Graph Fully Traversable,Hard,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2221136037/,Published code: AI-assisted reference,,,,Published,,,

@@ -231,6 +231,7 @@ problem_id,title,difficulty,slug,evidence
 674,Longest Continuous Increasing Subsequence,Easy,longest-continuous-increasing-subsequence,December 1 accepted export
 678,Valid Parenthesis String,Medium,valid-parenthesis-string,December 1 accepted export
 682,Baseball Game,Easy,baseball-game,December 1 accepted export
+684,Redundant Connection,Medium,redundant-connection,https://leetcode.com/submissions/detail/2221102222/
 686,Repeated String Match,Medium,repeated-string-match,December 1 accepted export
 692,Top K Frequent Words,Medium,top-k-frequent-words,December 1 accepted export
 693,Binary Number with Alternating Bits,Easy,binary-number-with-alternating-bits,December 1 accepted export
@@ -294,6 +295,7 @@ problem_id,title,difficulty,slug,evidence
 962,Maximum Width Ramp,Medium,maximum-width-ramp,https://leetcode.com/submissions/detail/2214368998/
 974,Subarray Sums Divisible by K,Medium,subarray-sums-divisible-by-k,https://leetcode.com/submissions/detail/2210666725/
 977,Squares of a Sorted Array,Easy,squares-of-a-sorted-array,December 1 accepted export
+990,Satisfiability of Equality Equations,Medium,satisfiability-of-equality-equations,https://leetcode.com/submissions/detail/2221124228/
 1002,Find Common Characters,Easy,find-common-characters,December 1 accepted export
 1004,Max Consecutive Ones III,Medium,max-consecutive-ones-iii,December 1 accepted export
 1005,Maximize Sum Of Array After K Negations,Easy,maximize-sum-of-array-after-k-negations,December 1 accepted export
@@ -324,6 +326,7 @@ problem_id,title,difficulty,slug,evidence
 1283,Find the Smallest Divisor Given a Threshold,Medium,find-the-smallest-divisor-given-a-threshold,https://leetcode.com/submissions/detail/2211158276/
 1290,Convert Binary Number in a Linked List to Integer,Easy,convert-binary-number-in-a-linked-list-to-integer,https://leetcode.com/submissions/detail/2212778421/
 1310,XOR Queries of a Subarray,Medium,xor-queries-of-a-subarray,https://leetcode.com/submissions/detail/2210665744/
+1319,Number of Operations to Make Network Connected,Medium,number-of-operations-to-make-network-connected,https://leetcode.com/submissions/detail/2221109660/
 1323,Maximum 69 Number,Easy,maximum-69-number,December 1 accepted export
 1329,Sort the Matrix Diagonally,Medium,sort-the-matrix-diagonally,December 1 accepted export
 1339,Maximum Product of Splitted Binary Tree,Medium,maximum-product-of-splitted-binary-tree,December 1 accepted export
@@ -363,6 +366,7 @@ problem_id,title,difficulty,slug,evidence
 1557,Minimum Number of Vertices to Reach All Nodes,Medium,minimum-number-of-vertices-to-reach-all-nodes,https://leetcode.com/submissions/detail/2220481517/
 1569,Number of Ways to Reorder Array to Get Same BST,Hard,number-of-ways-to-reorder-array-to-get-same-bst,December 1 accepted export
 1574,Shortest Subarray to be Removed to Make Array Sorted,Medium,shortest-subarray-to-be-removed-to-make-array-sorted,https://leetcode.com/submissions/detail/2209933887/
+1579,Remove Max Number of Edges to Keep Graph Fully Traversable,Hard,remove-max-number-of-edges-to-keep-graph-fully-traversable,https://leetcode.com/submissions/detail/2221136037/
 1582,Special Positions in a Binary Matrix,Easy,special-positions-in-a-binary-matrix,December 1 accepted export
 1642,Furthest Building You Can Reach,Medium,furthest-building-you-can-reach,https://leetcode.com/submissions/detail/2218922367/
 1652,Defuse the Bomb,Easy,defuse-the-bomb,December 1 accepted export
@@ -393,6 +397,7 @@ problem_id,title,difficulty,slug,evidence
 1935,Maximum Number of Words You Can Type,Easy,maximum-number-of-words-you-can-type,December 1 accepted export
 1941,Check if All Characters Have Equal Number of Occurrences,Easy,check-if-all-characters-have-equal-number-of-occurrences,https://leetcode.com/submissions/detail/2207933853/
 1961,Check If String Is a Prefix of Array,Easy,check-if-string-is-a-prefix-of-array,https://leetcode.com/submissions/detail/2220215409/
+1971,Find if Path Exists in Graph,Easy,find-if-path-exists-in-graph,https://leetcode.com/submissions/detail/2221093578/
 1980,Find Unique Binary String,Medium,find-unique-binary-string,December 1 accepted export
 1984,Minimum Difference Between Highest and Lowest of K Scores,Easy,minimum-difference-between-highest-and-lowest-of-k-scores,December 1 accepted export
 1992,Find All Groups of Farmland,Medium,find-all-groups-of-farmland,https://leetcode.com/submissions/detail/2217285100/
@@ -406,6 +411,7 @@ problem_id,title,difficulty,slug,evidence
 2094,Finding 3-Digit Even Numbers,Easy,finding-3-digit-even-numbers,December 1 accepted export
 2095,Delete the Middle Node of a Linked List,Medium,delete-the-middle-node-of-a-linked-list,https://leetcode.com/submissions/detail/2212778628/
 2097,Valid Arrangement of Pairs,Hard,valid-arrangement-of-pairs,https://leetcode.com/submissions/detail/2210664885/
+2104,Sum of Subarray Ranges,Medium,sum-of-subarray-ranges,https://leetcode.com/submissions/detail/2221056991/
 2106,Maximum Fruits Harvested After at Most K Steps,Hard,maximum-fruits-harvested-after-at-most-k-steps,December 1 accepted export
 2108,Find First Palindromic String in the Array,Easy,find-first-palindromic-string-in-the-array,December 1 accepted export
 2129,Capitalize the Title,Easy,capitalize-the-title,December 1 accepted export
