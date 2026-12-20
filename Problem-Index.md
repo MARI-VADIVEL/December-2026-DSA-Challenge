@@ -110,3 +110,8 @@
 | 18 | [#207 Course Schedule](Day-18/Problem-03/README.md) | Medium |
 | 18 | [#802 Find Eventual Safe States](Day-18/Problem-04/README.md) | Medium |
 | 18 | [#2050 Parallel Courses III](Day-18/Problem-05/README.md) | Hard |
+| 19 | [#1971 Find if Path Exists in Graph](Day-19/Problem-01/README.md) | Easy |
+| 19 | [#684 Redundant Connection](Day-19/Problem-02/README.md) | Medium |
+| 19 | [#1319 Number of Operations to Make Network Connected](Day-19/Problem-03/README.md) | Medium |
+| 19 | [#990 Satisfiability of Equality Equations](Day-19/Problem-04/README.md) | Medium |
+| 19 | [#1579 Remove Max Number of Edges to Keep Graph Fully Traversable](Day-19/Problem-05/README.md) | Hard |

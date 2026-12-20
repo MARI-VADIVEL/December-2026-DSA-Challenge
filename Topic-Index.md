@@ -190,3 +190,11 @@
 - Detect prerequisite cycles · [#207 Course Schedule](Day-18/Problem-03/README.md)
 - Eliminate terminal vertices · [#802 Find Eventual Safe States](Day-18/Problem-04/README.md)
 - Critical path in a DAG · [#2050 Parallel Courses III](Day-18/Problem-05/README.md)
+
+## Day 19 · Union Find
+
+- Undirected connectivity · [#1971 Find if Path Exists in Graph](Day-19/Problem-01/README.md)
+- Detect a redundant edge · [#684 Redundant Connection](Day-19/Problem-02/README.md)
+- Count network components · [#1319 Number of Operations to Make Network Connected](Day-19/Problem-03/README.md)
+- Merge equality classes · [#990 Satisfiability of Equality Equations](Day-19/Problem-04/README.md)
+- Share a spanning forest · [#1579 Remove Max Number of Edges to Keep Graph Fully Traversable](Day-19/Problem-05/README.md)
