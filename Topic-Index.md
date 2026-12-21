@@ -198,3 +198,11 @@
 - Count network components · [#1319 Number of Operations to Make Network Connected](Day-19/Problem-03/README.md)
 - Merge equality classes · [#990 Satisfiability of Equality Equations](Day-19/Problem-04/README.md)
 - Share a spanning forest · [#1579 Remove Max Number of Edges to Keep Graph Fully Traversable](Day-19/Problem-05/README.md)
+
+## Day 20 · Shortest paths
+
+- Two arcs of a cycle · [#1184 Distance Between Bus Stops](Day-20/Problem-01/README.md)
+- Eight-direction BFS · [#1091 Shortest Path in Binary Matrix](Day-20/Problem-02/README.md)
+- Multi-source BFS · [#994 Rotting Oranges](Day-20/Problem-03/README.md)
+- Dijkstra on directed edges · [#743 Network Delay Time](Day-20/Problem-04/README.md)
+- 0–1 BFS · [#2290 Minimum Obstacle Removal to Reach Corner](Day-20/Problem-05/README.md)

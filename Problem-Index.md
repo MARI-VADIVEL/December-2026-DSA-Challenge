@@ -115,3 +115,8 @@
 | 19 | [#1319 Number of Operations to Make Network Connected](Day-19/Problem-03/README.md) | Medium |
 | 19 | [#990 Satisfiability of Equality Equations](Day-19/Problem-04/README.md) | Medium |
 | 19 | [#1579 Remove Max Number of Edges to Keep Graph Fully Traversable](Day-19/Problem-05/README.md) | Hard |
+| 20 | [#1184 Distance Between Bus Stops](Day-20/Problem-01/README.md) | Easy |
+| 20 | [#1091 Shortest Path in Binary Matrix](Day-20/Problem-02/README.md) | Medium |
+| 20 | [#994 Rotting Oranges](Day-20/Problem-03/README.md) | Medium |
+| 20 | [#743 Network Delay Time](Day-20/Problem-04/README.md) | Medium |
+| 20 | [#2290 Minimum Obstacle Removal to Reach Corner](Day-20/Problem-05/README.md) | Hard |
