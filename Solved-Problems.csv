@@ -404,6 +404,7 @@ problem_id,title,difficulty,slug,evidence
 2000,Reverse Prefix of Word,Easy,reverse-prefix-of-word,https://leetcode.com/submissions/detail/2209010172/
 2006,Count Number of Pairs With Absolute Difference K,Easy,count-number-of-pairs-with-absolute-difference-k,December 1 accepted export
 2032,Two Out of Three,Easy,two-out-of-three,December 1 accepted export
+2060,Check if an Original String Exists Given Two Encoded Strings,Hard,check-if-an-original-string-exists-given-two-encoded-strings,https://leetcode.com/submissions/detail/2221677302/
 2062,Count Vowel Substrings of a String,Easy,count-vowel-substrings-of-a-string,December 1 accepted export
 2086,Minimum Number of Food Buckets to Feed the Hamsters,Medium,minimum-number-of-food-buckets-to-feed-the-hamsters,https://leetcode.com/submissions/detail/2211155498/
 2088,Count Fertile Pyramids in a Land,Hard,count-fertile-pyramids-in-a-land,https://leetcode.com/submissions/detail/2216515615/
