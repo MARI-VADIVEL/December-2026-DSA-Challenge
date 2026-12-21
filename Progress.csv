@@ -80,3 +80,4 @@ date_ist,day,topic,problem_id,title,difficulty,learning_status,attempted,judge_v
 2026-12-20,19,Union Find,1319,Number of Operations to Make Network Connected,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2221109660/,Published code: AI-assisted reference,,,,Published,,,
 2026-12-20,19,Union Find,990,Satisfiability of Equality Equations,Medium,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2221124228/,Published code: AI-assisted reference,,,,Published,,,
 2026-12-20,19,Union Find,1579,Remove Max Number of Edges to Keep Graph Fully Traversable,Hard,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2221136037/,Published code: AI-assisted reference,,,,Published,,,
+2026-12-21,20,Shortest paths,1184,Distance Between Bus Stops,Easy,Accepted,Yes,Accepted,https://leetcode.com/submissions/detail/2221685071/,Published code: AI-assisted reference,,,,Published,,,

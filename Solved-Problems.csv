@@ -314,6 +314,7 @@ problem_id,title,difficulty,slug,evidence
 1122,Relative Sort Array,Easy,relative-sort-array,https://leetcode.com/submissions/detail/2211924850/
 1154,Day of the Year,Easy,day-of-the-year,December 1 accepted export
 1161,Maximum Level Sum of a Binary Tree,Medium,maximum-level-sum-of-a-binary-tree,December 1 accepted export
+1184,Distance Between Bus Stops,Easy,distance-between-bus-stops,https://leetcode.com/submissions/detail/2221685071/
 1189,Maximum Number of Balloons,Easy,maximum-number-of-balloons,December 1 accepted export
 1200,Minimum Absolute Difference,Easy,minimum-absolute-difference,December 1 accepted export
 1201,Ugly Number III,Medium,ugly-number-iii,December 1 accepted export
