@@ -33,12 +33,14 @@ problem_id,title,difficulty,slug,evidence
 39,Combination Sum,Medium,combination-sum,December 1 accepted export
 40,Combination Sum II,Medium,combination-sum-ii,December 1 accepted export
 42,Trapping Rain Water,Hard,trapping-rain-water,December 1 accepted export
+45,Jump Game II,Medium,jump-game-ii,User confirmed December 22
 46,Permutations,Medium,permutations,December 1 accepted export
 47,Permutations II,Medium,permutations-ii,December 1 accepted export
 49,Group Anagrams,Medium,group-anagrams,December 1 accepted export
 50,"Pow(x, n)",Medium,powx-n,https://leetcode.com/submissions/detail/2215892377/
 52,N-Queens II,Hard,n-queens-ii,https://leetcode.com/submissions/detail/2217284891/
 53,Maximum Subarray,Medium,maximum-subarray,December 1 accepted export
+55,Jump Game,Medium,jump-game,User confirmed December 22
 56,Merge Intervals,Medium,merge-intervals,https://leetcode.com/submissions/detail/2211941288/
 58,Length of Last Word,Easy,length-of-last-word,December 1 accepted export
 61,Rotate List,Medium,rotate-list,December 1 accepted export
@@ -190,6 +192,7 @@ problem_id,title,difficulty,slug,evidence
 438,Find All Anagrams in a String,Medium,find-all-anagrams-in-a-string,December 1 accepted export
 442,Find All Duplicates in an Array,Medium,find-all-duplicates-in-an-array,December 1 accepted export
 448,Find All Numbers Disappeared in an Array,Easy,find-all-numbers-disappeared-in-an-array,December 1 accepted export
+452,Minimum Number of Arrows to Burst Balloons,Medium,minimum-number-of-arrows-to-burst-balloons,User confirmed December 22
 453,Minimum Moves to Equal Array Elements,Medium,minimum-moves-to-equal-array-elements,December 1 accepted export
 454,4Sum II,Medium,4sum-ii,December 1 accepted export
 455,Assign Cookies,Easy,assign-cookies,December 1 accepted export
@@ -223,6 +226,7 @@ problem_id,title,difficulty,slug,evidence
 621,Task Scheduler,Medium,task-scheduler,December 1 accepted export
 622,Design Circular Queue,Medium,design-circular-queue,https://leetcode.com/submissions/detail/2215481531/
 628,Maximum Product of Three Numbers,Easy,maximum-product-of-three-numbers,December 1 accepted export
+630,Course Schedule III,Hard,course-schedule-iii,User confirmed December 22
 643,Maximum Average Subarray I,Easy,maximum-average-subarray-i,December 1 accepted export
 645,Set Mismatch,Easy,set-mismatch,December 1 accepted export
 648,Replace Words,Medium,replace-words,December 1 accepted export
@@ -271,6 +275,7 @@ problem_id,title,difficulty,slug,evidence
 852,Peak Index in a Mountain Array,Medium,peak-index-in-a-mountain-array,December 1 accepted export
 856,Score of Parentheses,Medium,score-of-parentheses,December 1 accepted export
 859,Buddy Strings,Easy,buddy-strings,December 1 accepted export
+860,Lemonade Change,Easy,lemonade-change,User confirmed December 22
 865,Smallest Subtree with all the Deepest Nodes,Medium,smallest-subtree-with-all-the-deepest-nodes,December 1 accepted export
 868,Binary Gap,Easy,binary-gap,December 1 accepted export
 872,Leaf-Similar Trees,Easy,leaf-similar-trees,December 1 accepted export
