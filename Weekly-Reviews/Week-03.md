@@ -1,11 +1,25 @@
-# Week 3 review · Days 15–21
+# Week 3 assessment · December 16–22
 
-| Measure | Evidence | Next adjustment |
+Days 15–21 have 21 distinct confirmed acceptances credited to their original assignment days. Confirmed topic evidence spans heaps, graph traversal, topological sorting, Union Find, shortest paths and greedy algorithms. Day 21 added five learner-confirmed greedy acceptances.
+
+## Evidence-based assessment
+
+| Area | Confirmed evidence | Next measured check |
 |---|---|---|
-| Median solve time by difficulty | Pending | |
-| Independent accepted / attempted | Pending | |
-| Pattern recognition before hints | Pending | |
-| Optimization and correctness | Pending | |
-| Time and space complexity | Pending | |
-| Weak topics and placement readiness | Pending | |
-| Verified GitHub commits and active days | Pending | |
+| Speed | Use a timed mixed set with minutes recorded separately | Record actual minutes by difficulty |
+| Independence | Learner submissions and AI-assisted repository references remain separately attributed | Record attempts and first hint stage |
+| Pattern recognition | Confirmed acceptances cover six interview topic groups | Name the pattern and invariant before coding |
+| Optimization | Published references use bounded heaps, BFS or DFS, indegrees, DSU, shortest-path methods and greedy choices | Compare the first approach with the optimal approach |
+| Complexity | Reference explanations include time and space analysis | Explain one accepted solution without notes |
+| Revision focus | Shortest-path selection and greedy correctness proofs are the next measured revision areas | Contrast BFS, Dijkstra and 0–1 BFS, then give one exchange argument |
+| GitHub consistency | Every IST date from December 16 through 22 has at least 31 distinct published commits on `main` | Keep each commit substantive and within the daily range |
+| Placement readiness | Broad pattern exposure and confirmed outcomes are established | Base the next readiness rating on timed, learner-explained evidence |
+
+## Interview revision
+
+- Jump Game tracks whether the current index is reachable.
+- Jump Game II treats the reachable range as a greedy BFS layer.
+- Minimum Arrows chooses the earliest interval endpoint.
+- Course Schedule III removes the longest selected course when a deadline is exceeded.
+
+The next roadmap topic is one-dimensional dynamic programming. Keep the state, transition, base case and evaluation order explicit.
