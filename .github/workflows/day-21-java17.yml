@@ -1,0 +1,38 @@
+name: Day 21 Java 17 tests
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "Day-21/**"
+      - ".github/workflows/day-21-java17.yml"
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Compile and run Day 21 tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          for number in 01 02 03 04 05; do
+            work_dir="$(mktemp -d)"
+            cp "Day-21/Problem-${number}/Solution.java" "${work_dir}/Solution.java"
+            cp "Day-21/tests/Problem-${number}-Test.java" "${work_dir}/Main.java"
+            (
+              cd "${work_dir}"
+              javac --release 17 Solution.java Main.java
+              java Main
+            )
+            echo "Problem-${number}: PASS"
+          done
