@@ -120,3 +120,9 @@
 | 20 | [#994 Rotting Oranges](Day-20/Problem-03/README.md) | Medium |
 | 20 | [#743 Network Delay Time](Day-20/Problem-04/README.md) | Medium |
 | 20 | [#2290 Minimum Obstacle Removal to Reach Corner](Day-20/Problem-05/README.md) | Hard |
+
+| 21 | [ #860 Lemonade Change ](Day-21/Problem-01/README.md) | Easy |
+| 21 | [ #55 Jump Game ](Day-21/Problem-02/README.md) | Medium |
+| 21 | [ #45 Jump Game II ](Day-21/Problem-03/README.md) | Medium |
+| 21 | [ #452 Minimum Number of Arrows to Burst Balloons ](Day-21/Problem-04/README.md) | Medium |
+| 21 | [ #630 Course Schedule III ](Day-21/Problem-05/README.md) | Hard |
