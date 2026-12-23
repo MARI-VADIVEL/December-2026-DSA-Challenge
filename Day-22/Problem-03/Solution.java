@@ -1,0 +1,1 @@
+class Solution { public int numDecodings(String s){int a=1,b=s.charAt(0)=='0'?0:1;for(int i=1;i<s.length();i++){int c=s.charAt(i)=='0'?0:b;int v=(s.charAt(i-1)-'0')*10+s.charAt(i)-'0';if(v>=10&&v<=26)c+=a;a=b;b=c;}return b;} }
