@@ -1,0 +1,1 @@
+class EdgeTest { public static void main(String[] args){var inputs=new int[]{0,1,7};var expected=new int[]{0,1,3};for(int i=0;i<inputs.length;i++){var actual=new Solution().getMaximumGenerated(inputs[i]);if(!java.util.Objects.equals(actual,expected[i]))throw new AssertionError("case "+i+": "+actual);}System.out.println("PASS 1646");} }
