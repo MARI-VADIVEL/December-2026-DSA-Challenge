@@ -65,6 +65,7 @@ problem_id,title,difficulty,slug,evidence
 85,Maximal Rectangle,Hard,maximal-rectangle,December 1 accepted export
 86,Partition List,Medium,partition-list,https://leetcode.com/submissions/detail/2212778685/
 90,Subsets II,Medium,subsets-ii,https://leetcode.com/submissions/detail/2216524125/
+91,Decode Ways,Medium,decode-ways,User confirmed December 23
 92,Reverse Linked List II,Medium,reverse-linked-list-ii,https://leetcode.com/submissions/detail/2212778735/
 93,Restore IP Addresses,Medium,restore-ip-addresses,December 1 accepted export
 94,Binary Tree Inorder Traversal,Easy,binary-tree-inorder-traversal,December 1 accepted export
@@ -114,6 +115,7 @@ problem_id,title,difficulty,slug,evidence
 179,Largest Number,Medium,largest-number,December 1 accepted export
 189,Rotate Array,Medium,rotate-array,December 1 accepted export
 190,Reverse Bits,Easy,reverse-bits,December 1 accepted export
+198,House Robber,Medium,house-robber,User confirmed December 23
 199,Binary Tree Right Side View,Medium,binary-tree-right-side-view,https://leetcode.com/submissions/detail/2218080486/
 202,Happy Number,Easy,happy-number,December 1 accepted export
 203,Remove Linked List Elements,Easy,remove-linked-list-elements,December 1 accepted export
@@ -143,6 +145,7 @@ problem_id,title,difficulty,slug,evidence
 268,Missing Number,Easy,missing-number,December 1 accepted export
 274,H-Index,Medium,h-index,December 1 accepted export
 275,H-Index II,Medium,h-index-ii,December 1 accepted export
+279,Perfect Squares,Medium,perfect-squares,User confirmed December 23
 283,Move Zeroes,Easy,move-zeroes,December 1 accepted export
 287,Find the Duplicate Number,Medium,find-the-duplicate-number,December 1 accepted export
 290,Word Pattern,Easy,word-pattern,December 1 accepted export
@@ -346,6 +349,7 @@ problem_id,title,difficulty,slug,evidence
 1385,Find the Distance Value Between Two Arrays,Easy,find-the-distance-value-between-two-arrays,December 1 accepted export
 1400,Construct K Palindrome Strings,Medium,construct-k-palindrome-strings,https://leetcode.com/submissions/detail/2207941389/
 1404,Number of Steps to Reduce a Number in Binary Representation to One,Medium,number-of-steps-to-reduce-a-number-in-binary-representation-to-one,December 1 accepted export
+1406,Stone Game III,Hard,stone-game-iii,User confirmed December 23
 1410,HTML Entity Parser,Medium,html-entity-parser,https://leetcode.com/submissions/detail/2207942523/
 1411,Number of Ways to Paint N × 3 Grid,Hard,number-of-ways-to-paint-n-3-grid,December 1 accepted export
 1436,Destination City,Easy,destination-city,https://leetcode.com/submissions/detail/2220233679/
@@ -375,6 +379,7 @@ problem_id,title,difficulty,slug,evidence
 1579,Remove Max Number of Edges to Keep Graph Fully Traversable,Hard,remove-max-number-of-edges-to-keep-graph-fully-traversable,https://leetcode.com/submissions/detail/2221136037/
 1582,Special Positions in a Binary Matrix,Easy,special-positions-in-a-binary-matrix,December 1 accepted export
 1642,Furthest Building You Can Reach,Medium,furthest-building-you-can-reach,https://leetcode.com/submissions/detail/2218922367/
+1646,Get Maximum in Generated Array,Easy,get-maximum-in-generated-array,User confirmed December 23
 1652,Defuse the Bomb,Easy,defuse-the-bomb,December 1 accepted export
 1653,Minimum Deletions to Make String Balanced,Medium,minimum-deletions-to-make-string-balanced,December 1 accepted export
 1672,Richest Customer Wealth,Easy,richest-customer-wealth,December 1 accepted export
