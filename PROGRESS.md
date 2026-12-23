@@ -4,4 +4,4 @@
 
 [Confirmed submissions](Progress.csv) · [Assignment history](Problem-Index.md) · [Solved-problem database](Solved-Problems.csv) · [Week 3 assessment](Weekly-Reviews/Week-03.md) · [Week 2 assessment](Weekly-Reviews/Week-02.md) · [Week 1 assessment](Weekly-Reviews/Week-01.md)
 
-The 116 published primary solutions are AI-assisted references. Submission evidence and code attribution are recorded separately.
+The 126 published primary solutions are AI-assisted references. Submission evidence and code attribution are recorded separately.
