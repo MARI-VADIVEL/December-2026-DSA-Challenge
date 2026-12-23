@@ -1,0 +1,1 @@
+class EdgeTest { public static void main(String[] args){var inputs=new int[][]{{0},{2,7,9,3,1},{2,1,1,2}};var expected=new int[]{0,12,4};for(int i=0;i<inputs.length;i++){var actual=new Solution().rob(inputs[i]);if(!java.util.Objects.equals(actual,expected[i]))throw new AssertionError("case "+i+": "+actual);}System.out.println("PASS 198");} }
