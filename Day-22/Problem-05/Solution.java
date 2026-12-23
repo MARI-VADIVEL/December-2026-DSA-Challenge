@@ -1,0 +1,1 @@
+class Solution { public String stoneGameIII(int[] v){int n=v.length;int[] dp=new int[n+1];for(int i=n-1;i>=0;i--){int sum=0,best=Integer.MIN_VALUE;for(int k=0;k<3&&i+k<n;k++){sum+=v[i+k];best=Math.max(best,sum-dp[i+k+1]);}dp[i]=best;}return dp[0]>0?"Alice":dp[0]<0?"Bob":"Tie";} }
