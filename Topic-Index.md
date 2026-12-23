@@ -214,3 +214,11 @@
 - [ #45 Jump Game II ](Day-21/Problem-03/README.md) · Greedy BFS layers
 - [ #452 Minimum Number of Arrows to Burst Balloons ](Day-21/Problem-04/README.md) · Earliest interval endpoint
 - [ #630 Course Schedule III ](Day-21/Problem-05/README.md) · Deadline ordering and max heap
+
+## Day 22 exercises
+
+- [#1646 Get Maximum in Generated Array](Day-22/Problem-01/README.md) · Easy
+- [#198 House Robber](Day-22/Problem-02/README.md) · Medium
+- [#91 Decode Ways](Day-22/Problem-03/README.md) · Medium
+- [#279 Perfect Squares](Day-22/Problem-04/README.md) · Medium
+- [#1406 Stone Game III](Day-22/Problem-05/README.md) · Hard
