@@ -1,9 +1,13 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")"
+out=$(mktemp -d)
+trap 'rm -rf "$out"' EXIT
 for p in Problem-0{1..5}; do
-  out=$(mktemp -d)
-  javac --release 17 -d "$out" "$p/Solution.java" "$p/EdgeTest.java"
-  java -cp "$out" EdgeTest
-  rm -rf "$out"
+  work="$out/$p"
+  mkdir -p "$work"
+  javac --release 17 -d "$work" "$p/Solution.java" "$p/EdgeTest.java" "$p/CrossCheck.java" "$p/BoundaryTest.java"
+  for suite in EdgeTest CrossCheck BoundaryTest; do
+    java -cp "$work" "$suite"
+  done
 done
