@@ -1,0 +1,23 @@
+name: Day 22 Java 17 tests
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "Day-22/**"
+      - ".github/workflows/day-22-java17.yml"
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Compile and run Day 22 tests
+        shell: bash
+        run: bash Day-22/run-tests.sh
