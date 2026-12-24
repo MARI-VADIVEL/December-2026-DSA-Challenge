@@ -23,16 +23,4 @@ jobs:
 
       - name: Compile and run Day 21 tests
         shell: bash
-        run: |
-          set -euo pipefail
-          for number in 01 02 03 04 05; do
-            work_dir="$(mktemp -d)"
-            cp "Day-21/Problem-${number}/Solution.java" "${work_dir}/Solution.java"
-            cp "Day-21/tests/Problem-${number}-Test.java" "${work_dir}/Main.java"
-            (
-              cd "${work_dir}"
-              javac --release 17 Solution.java Main.java
-              java Main
-            )
-            echo "Problem-${number}: PASS"
-          done
+        run: bash Day-21/run-tests.sh
