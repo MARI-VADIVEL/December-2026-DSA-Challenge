@@ -1,0 +1,27 @@
+name: Days 03 and 04 Java 17 tests
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "Day-03/**"
+      - "Day-04/**"
+      - ".github/workflows/day-03-04-java17.yml"
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        day: ["03", "04"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Compile and run reference tests
+        shell: bash
+        run: bash Day-${{ matrix.day }}/run_tests.sh
