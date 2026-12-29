@@ -19,3 +19,11 @@ O(n) time and O(n) auxiliary space.
 ## Common mistake
 
 Equal letters with the same case must survive.
+
+## Insert a neutral pair
+
+In `abBAz`, deleting `bB` exposes `aA`, leaving `z`. A single pass that skips both pairs only when they are originally adjacent would leave `aAz`.
+
+An inserted opposite-case pair can always cancel first. If either letter cancels with a neighbor instead, the surviving letter has the same case and value as that neighbor. The reduced string is unchanged.
+
+See [PropertyTest.java](PropertyTest.java) for the executable check.
