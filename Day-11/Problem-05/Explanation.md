@@ -19,3 +19,11 @@ O(n) time and O(k) auxiliary space plus O(n−k+1) output space. Each index is p
 ## Common mistake
 
 Emit the first answer at right=k−1. At right=k, index zero has expired.
+
+## Reverse the window order
+
+For `[5,1,4,4]` with width 2, maxima are `[5,4,4]`. Reversing the input gives `[4,4,5]` as the sequence of maxima.
+
+Window i maps to window n−k−i in the reversed array. Its members are identical up to order, so its maximum stays fixed. Equal peaks stress the expiry rule when one copy leaves.
+
+See [PropertyTest.java](PropertyTest.java) for the executable check.
