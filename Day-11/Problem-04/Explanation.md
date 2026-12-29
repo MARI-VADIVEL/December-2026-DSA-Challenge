@@ -19,3 +19,11 @@ O(n) time and O(w) auxiliary space for the peak active window size w, up to O(n)
 ## Common mistake
 
 An equal extreme may outlive its earlier copy. Store indices so expiration is unambiguous.
+
+## Scale the limit too
+
+With `[8,2,4,7]` and limit 4, the best length is 2. Doubling the numbers and limit preserves that length. Raising the original limit to 5 admits `[2,4,7]`.
+
+A positive factor scales the range and limit equally. Separately, relaxing the limit can only add valid windows. Use values small enough to avoid overflow when testing scaling.
+
+See [PropertyTest.java](PropertyTest.java) for the executable check.
