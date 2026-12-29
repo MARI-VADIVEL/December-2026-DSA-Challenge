@@ -19,3 +19,11 @@ O(n) time and O(n) auxiliary space, plus the output.
 ## Common mistake
 
 Counting only popped heights misses the taller blocker. Counting past the blocker adds hidden people.
+
+## Append the tallest observer
+
+For `[4,1,3]`, appending 5 adds one visible person for 4 and 3. The intervening 3 blocks 1 from seeing 5.
+
+The appended person is visible exactly to strict suffix maxima. Existing pairs keep the same intervening heights. Scanning backwards with one maximum predicts every changed count.
+
+See [PropertyTest.java](PropertyTest.java) for the executable check.
