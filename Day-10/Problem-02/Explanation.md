@@ -19,3 +19,11 @@ O(n) time and O(n) auxiliary space across the two scans.
 ## Common mistake
 
 Equality is allowed for a ramp. Keep the earliest copy of an equal left value.
+
+## Reverse and complement
+
+For `[6,0,8,2]`, indices 1 and 3 give width 2. Reverse and subtract each value from 10 to obtain `[8,2,10,4]`. Indices 0 and 2 retain width 2.
+
+A pair (i,j) maps to (n−1−j,n−1−i). Complementing flips the comparison back and the difference of indices stays j−i. The mapping is reversible, including for ties.
+
+See [PropertyTest.java](PropertyTest.java) for the executable check.
