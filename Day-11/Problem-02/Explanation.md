@@ -19,3 +19,11 @@ O(1) time per operation and O(k) allocated space.
 ## Common mistake
 
 Compute the rear from head+size−1 only after checking that the queue contains a value.
+
+## Vary the physical head
+
+A capacity-three queue holding `[4,5,6]` may occupy slots `[6,4,5]` when the head is 1. The rear is at slot 0.
+
+Enqueuing and removing a temporary value from an empty queue changes only the physical offset. Matching operations after this rotation must produce identical front and rear values, even across wraparound.
+
+See [PropertyTest.java](PropertyTest.java) for the executable check.
