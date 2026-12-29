@@ -19,3 +19,11 @@ O(n) time and O(n) auxiliary space.
 ## Common mistake
 
 Using strict comparisons on both boundaries can double-count equal minima. Promote to long before multiplying.
+
+## Count ties exactly once
+
+For `[2,2,3]`, the first 2 owns one interval, the second owns four, and 3 owns one. Contributions total 2 + 8 + 3 = 13.
+
+Popping on equality gives the rightmost minimum ownership. Adding one to every element raises every subarray minimum by one. The total must increase by n(n+1)/2 modulo the result modulus.
+
+See [PropertyTest.java](PropertyTest.java) for the executable check.
