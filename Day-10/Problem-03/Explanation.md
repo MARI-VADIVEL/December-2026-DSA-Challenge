@@ -19,3 +19,11 @@ O(n) time. The returned array doubles as a stack, using O(k) output space and O(
 ## Common mistake
 
 Include the current index in the remaining count. Dropping equal values can waste a slot needed later.
+
+## Preserve the first difference
+
+For `[5,2,2,4]` and k=3, removing 5 gives `[2,2,4]`. Raising each value v to 3v+1 gives `[7,7,13]` for those same positions.
+
+A strictly increasing transformation preserves ties and the order of the first unequal elements. The optimal value sequence therefore transforms element by element for every legal k.
+
+See [PropertyTest.java](PropertyTest.java) for the executable check.
