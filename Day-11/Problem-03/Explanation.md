@@ -19,3 +19,11 @@ O(n) time and O(n) space.
 ## Common mistake
 
 Requeue the survivor after a full round. Reusing its original time lets it act too early.
+
+## Swap party labels
+
+In `RDD`, R removes the first D. The remaining D acts before R returns. Swapping labels gives `DRR`, with the opposite winner.
+
+Turn order depends on positions. Swapping labels exchanges the two queues at every step. This catches code that chooses a fixed party when both groups survive a round.
+
+See [PropertyTest.java](PropertyTest.java) for the executable check.
