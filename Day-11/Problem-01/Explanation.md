@@ -19,3 +19,11 @@ Amortized O(1) time per call, O(w) worst-case time for a single eviction burst, 
 ## Common mistake
 
 Evicting a timestamp equal to the lower bound loses a valid call.
+
+## Shift the clock
+
+Calls at 1, 3001 and 3002 return 1, 2 and 2. Shifting all three timestamps by 500 preserves those answers.
+
+The window depends only on differences. A gap of exactly 3000 keeps the old call. A gap of 3001 removes it. Two separate counters also expose accidental shared state.
+
+See [PropertyTest.java](PropertyTest.java) for the executable check.
