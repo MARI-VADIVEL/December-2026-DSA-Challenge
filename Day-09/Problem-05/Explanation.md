@@ -19,3 +19,11 @@ The stack takes O(n) time and O(n) auxiliary space. Two directional scans achiev
 ## Common mistake
 
 Counting all matched pairs across an unmatched close incorrectly joins separate substrings.
+
+## Mirror a valid region
+
+Reverse `)()(()` and swap both bracket types to obtain `())()(`. Both have longest valid length 2. Reversing alone would change the nesting rule.
+
+Matching pairs map to matching pairs in reverse order. Every valid substring has an equally long mirrored counterpart. Applying the transformation twice recovers the input, so neither maximum can exceed the other.
+
+See [PropertyTest.java](PropertyTest.java) for the executable check.
