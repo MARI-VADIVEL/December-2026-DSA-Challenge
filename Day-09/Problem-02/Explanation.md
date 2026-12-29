@@ -19,3 +19,11 @@ O(n) time and O(1) auxiliary space when the input array may be reused. To preser
 ## Common mistake
 
 Pop in a loop. A single push can unlock several requested values.
+
+## Separate identity from ordering
+
+Push `1,2,3` and request `3,1,2`. After popping 3, the top is 2. The buried 1 cannot be reached without violating the requested sequence.
+
+Any one-to-one renaming preserves every equality test. The implementation reuses the push array, so pass a fresh copy when comparing two requests.
+
+See [PropertyTest.java](PropertyTest.java) for the executable check.
