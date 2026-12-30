@@ -1,0 +1,22 @@
+name: Recursion and tree regression tests
+on:
+  push:
+    branches: [main]
+    paths: ['Day-12/**', 'Day-13/**', 'Day-14/**', '.github/workflows/day-12-14-java17.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    strategy:
+      matrix:
+        day: ['12', '13', '14']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - run: sh Day-${{ matrix.day }}/run_tests.sh
