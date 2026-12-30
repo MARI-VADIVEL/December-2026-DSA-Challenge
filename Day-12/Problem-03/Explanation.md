@@ -21,3 +21,11 @@ O(1) time and space for Java int. Counting bits manually takes O(log k) time and
 Describe the parent recurrence before simplifying the path to a population count.
 
 **Common mistake**　Taking the bit count of the one-based position shifts every answer.
+
+## Interview check — grammar siblings
+
+Row 3 is 0110. Its second symbol expands to 10 at positions 3 and 4 in row 4.
+
+Each parent produces itself followed by its complement. One-based indexing puts those children at 2k−1 and 2k. This checks every branch without constructing the next row.
+
+[Run the example family](PropertyTest.java) with the daily test runner.
