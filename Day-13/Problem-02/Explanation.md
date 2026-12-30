@@ -21,3 +21,11 @@ Worst-case O(n·2^n) time, optimal when all values are distinct because the outp
 Use [2,2] to distinguish a duplicate sibling choice from a valid deeper choice.
 
 **Common mistake**　Skipping an equal value at every depth loses [2,2]. Saving the mutable path itself makes answers change later.
+
+## Interview check — multiset subset counts
+
+For [1,1,2], choose zero, one or two ones and zero or one two. These choices give six distinct subsets.
+
+For frequencies a and b, the count is (a+1)(b+1). Checking how many copies of each value appear distinguishes duplicate output from a missing combination, regardless of list order.
+
+[Run the example family](PropertyTest.java) with the daily test runner.
