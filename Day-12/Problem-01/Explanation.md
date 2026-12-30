@@ -21,3 +21,11 @@ O(n) time and O(1) auxiliary space.
 Explain how toggling a single index turns an exponential recursion into a count per bit.
 
 **Common mistake**　Equal values occupy distinct positions. Deduplicating them changes the answer.
+
+## Interview check — subset XOR multiplicity
+
+For [1,2], the four XORs sum to 6. Appending another 1 doubles the sum to 12.
+
+Pair subsets by toggling one index containing a given bit. Exactly half have that bit set in their XOR. Duplicating an existing value preserves the available bits and doubles the number of subsets.
+
+[Run the example family](PropertyTest.java) with the daily test runner.
