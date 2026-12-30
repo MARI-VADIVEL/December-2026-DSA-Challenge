@@ -21,3 +21,11 @@ O(N) time for array-backed child lists. The stack uses O(N) space in a wide tree
 Explain why a traversal can append permanently to its answer, while a candidate path for a subset must be restored.
 
 **Common mistake**　Forward push order visits siblings backward. A leaf has an empty child list.
+
+## Interview check — preorder subtree boundaries
+
+A root 0 with children 1 and 2, where 1 has child 3, visits 0,1,3,2. Moving 2 first gives 0,2,1,3.
+
+Each child contributes a contiguous traversal block. Reordering children moves whole blocks while preserving the order inside each block. A stack must account for its last-in-first-out order.
+
+[Run the example family](PropertyTest.java) with the daily test runner.
