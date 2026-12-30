@@ -21,3 +21,11 @@ O(log n) time and O(log n) call stack. Tracking the head, spacing and direction 
 Show why reflecting the list converts the next sweep into the same smaller problem.
 
 **Common mistake**　Reflection on one-based labels uses m+1−i. With odd n, round down when computing m.
+
+## Interview check — elimination symmetry
+
+Both 8 and 9 leave [2,4,6,8] after the first pass. Right-to-left elimination on those four values leaves 6.
+
+After halving the labels, reflecting a list of length m maps survivor j to m+1−j. Doubling restores the even labels. An extra odd tail vanishes immediately.
+
+[Run the example family](PropertyTest.java) with the daily test runner.
