@@ -21,3 +21,11 @@ O(n!) time as an upper bound on the permutation search tree with constant-time m
 Explain why the lack of shared mutable arrays makes an explicit undo unnecessary.
 
 **Common mistake**　Mask the complement to the low n bits. Adding attacks without shifting them treats diagonals like columns.
+
+## Interview check — queen reflection pairs
+
+For a four-column board, the placements [2,4,1,3] and [3,1,4,2] reflect into each other.
+
+Vertical reflection preserves attacks. For n greater than one a fixed placement would require every queen in the center column, which violates column uniqueness. Thus solutions occur in pairs. Independent known totals also catch an implementation that always returns zero.
+
+[Run the example family](PropertyTest.java) with the daily test runner.
