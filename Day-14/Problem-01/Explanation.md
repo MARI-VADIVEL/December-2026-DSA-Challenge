@@ -19,3 +19,11 @@ O(n) time and O(h) auxiliary space, where h is tree height.
 ## Common mistake
 
 A single node has diameter zero. Returning the two-branch candidate to the parent would create a fork.
+
+## Interview check — diameter across unequal branches
+
+A root with a left chain of three edges and a right chain of two has diameter five. Changing every label leaves it unchanged.
+
+The unique path between the tips uses both chains. No other pair is farther apart. Counting nodes instead of edges introduces an extra one, especially visible on a singleton.
+
+[Run the example family](PropertyTest.java) with the daily test runner.
