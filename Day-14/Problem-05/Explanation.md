@@ -19,3 +19,11 @@ O(n) time and O(h) auxiliary space. Each node is pushed and popped once.
 ## Common mistake
 
 Initializing the best to zero allows an empty path. Passing both arms upward would reuse the branching node.
+
+## Interview check — maximum path through a fork
+
+For a root 5 above a child 4 with children 6 and 7, the best path is 6→4→7, worth 17. Counting all four nodes would create a fork.
+
+A path through the parent can use only one arm of the child. Vary the parent weight p and the answer becomes max(17,p+11). A second all-negative tree checks that state resets between calls.
+
+[Run the example family](PropertyTest.java) with the daily test runner.
