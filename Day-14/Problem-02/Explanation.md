@@ -19,3 +19,11 @@ O(n) time and O(h) call stack.
 ## Common mistake
 
 A node with only one child is internal. Returning its prefix early drops the last digits.
+
+## Interview check — decimal path extension
+
+Paths 12 and 13 sum to 25. Adding a final digit 4 to each yields 124 and 134, summing to 258.
+
+Appending digit d to every leaf multiplies the previous sum by ten and adds d once per leaf. Include zero to distinguish a zero-valued child from a missing child.
+
+[Run the example family](PropertyTest.java) with the daily test runner.
