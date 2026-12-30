@@ -21,3 +21,11 @@ For G positive cells, O(rows·cols + G·3^G) time: after the first move the pred
 Explain why the same cell can have different answers depending on the path that reached it.
 
 **Common mistake**　Adding the best two outgoing paths creates a fork. Caching by cell alone ignores the visited set.
+
+## Interview check — gold path restoration
+
+A grid with rows [1,2] and [0,3] has a path worth 6. Transposing it gives the same path with horizontal and vertical steps exchanged.
+
+Transposition preserves every legal path. Scaling all positive cells scales every path total. Restoring visited cells is necessary when exploring another starting point or reusing the same grid.
+
+[Run the example family](PropertyTest.java) with the daily test runner.
