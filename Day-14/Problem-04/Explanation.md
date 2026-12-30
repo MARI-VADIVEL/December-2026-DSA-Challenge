@@ -19,3 +19,11 @@ O(n) time, O(h) auxiliary stack and O(h) output.
 ## Common mistake
 
 Following only right children misses visible nodes in a deeper left subtree.
+
+## Interview check — right view after branch exhaustion
+
+A root 1 has children 2 and 3. If only 2 has a child 4, the right view is [1,3,4].
+
+The rightmost node can belong to the left subtree once the right subtree ends. Extending the right branch by one level hides exactly the left node at that depth. Deeper left nodes remain visible.
+
+[Run the example family](PropertyTest.java) with the daily test runner.
