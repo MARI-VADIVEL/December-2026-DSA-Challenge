@@ -21,3 +21,11 @@ O(log(|n|+2)) time and stack space. A loop can accumulate selected squares in co
 Derive the odd-exponent case aloud and explain why widening must happen before negation.
 
 **Common mistake**　Computing both half powers independently repeats the recursion. Negating Integer.MIN_VALUE as an int overflows.
+
+## Interview check — power decomposition
+
+For 2 raised to −5, split the exponent into −3 and −2. The factors 1/8 and 1/4 give 1/32.
+
+Binary powers are exactly representable in this range. Splitting a negative odd exponent with integer division requires a remainder. Using the same truncated half twice loses one factor.
+
+[Run the example family](PropertyTest.java) with the daily test runner.
