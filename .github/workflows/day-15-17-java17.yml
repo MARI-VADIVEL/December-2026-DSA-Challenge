@@ -1,0 +1,22 @@
+name: BST heap and graph regression tests
+on:
+  push:
+    branches: [main]
+    paths: ['Day-14/fixtures/**', 'Day-15/**', 'Day-16/**', 'Day-17/**', '.github/workflows/day-15-17-java17.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    strategy:
+      matrix:
+        day: ['15', '16', '17']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - run: sh Day-${{ matrix.day }}/run_tests.sh
