@@ -21,3 +21,11 @@ O((V+E) × 2^V) time and O(V × 2^V) auxiliary space.
 Explain why a second visit to the center can be essential and which two pieces of state determine future choices.
 
 **Common mistake** · Using a single visited flag per vertex prunes walks that have collected different sets.
+
+## Interview check — star graph revisit costs
+
+A star with four leaves needs six moves. Start at one leaf, cross the center to each remaining leaf, and finish at the last one.
+
+Every pair of consecutive distinct leaves requires at least two edges. Starting at a leaf attains twice the number of remaining leaves. A visited flag per vertex would incorrectly prevent center revisits.
+
+[Executable checks](PropertyTest.java) are included in the daily test runner.
