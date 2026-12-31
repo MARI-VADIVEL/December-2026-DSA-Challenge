@@ -19,3 +19,11 @@ O(log(n+1)) per insertion, O(1) per median and O(n) storage after n values. For 
 ## Common mistake
 
 Integer division truncates a half. Rebalancing sizes alone cannot fix sending new values to the wrong side.
+
+## Interview check — median reflection
+
+The median of [−4,1,2,8] is 1.5. Negating all entries gives −1.5.
+
+Negation reverses sorted order. The center element changes sign for odd lengths, and the two middle elements trade places and change sign for even lengths.
+
+[Executable checks](PropertyTest.java) are included in the daily test runner.
