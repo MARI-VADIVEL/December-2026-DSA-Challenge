@@ -19,3 +19,11 @@ O(h+k) time and O(h) auxiliary space. Up to h pushed nodes can still be waiting 
 ## Common mistake
 
 Counting on push produces discovery order, which need not be sorted.
+
+## Interview check — rank across tree shapes
+
+The third key of [1,2,3,4,5] is 3 whether it lives at the root or at depth two.
+
+An inorder walk enumerates the same ascending keys for every valid shape. Query all ranks in descending order to catch stale counters across calls.
+
+[Executable checks](PropertyTest.java) are included in the daily test runner.
