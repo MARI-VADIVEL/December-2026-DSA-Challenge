@@ -19,3 +19,11 @@ O(n) time and O(h) auxiliary space. Every node produces one constant-size summar
 ## Common mistake
 
 A negative key can be part of a valid winning subtree. Include its actual sum. Only the global best starts at zero.
+
+## Interview check — maximum BST subtree selection
+
+Root 4 with children 2 and 6 forms a BST worth 12. Swapping the children makes the root invalid and leaves 6 as the best leaf.
+
+A failed parent comparison must preserve both child results. A separate negative singleton checks that the empty choice remains available and a previous maximum is cleared.
+
+[Executable checks](PropertyTest.java) are included in the daily test runner.
