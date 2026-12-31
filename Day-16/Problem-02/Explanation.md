@@ -19,3 +19,11 @@ Initialization and fresh allocations cost O(1). With r returned seats, a release
 ## Common mistake
 
 Using a FIFO queue recycles in release order, which may differ from numeric order.
+
+## Interview check — seat reuse order
+
+Reserve all five seats and release 5,3,1. The next three reservations must return 1,3,5.
+
+The available set determines the next seat. Reversing release order distinguishes smallest-first allocation from a queue. A second release cycle checks state reuse.
+
+[Executable checks](PropertyTest.java) are included in the daily test runner.
