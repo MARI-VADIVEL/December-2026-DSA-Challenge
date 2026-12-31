@@ -21,3 +21,11 @@ O(V+E) time and O(V) auxiliary space.
 Explain why reachability from a fixed start differs from connectivity after ignoring edge direction.
 
 **Common mistake** · Mark on discovery so a cycle cannot add duplicate rooms.
+
+## Interview check — room reachability after a cut
+
+For 0→1→2→3, deleting 1→2 strands the last two rooms. A key to 2 in room 0 restores access.
+
+In a directed chain every forward link is essential. A shortcut to the first unreachable room repairs the cut because all later links remain intact.
+
+[Executable checks](PropertyTest.java) are included in the daily test runner.
