@@ -21,3 +21,11 @@ O(rows × cols) time and O(1) auxiliary space.
 Explain why two boundary edges disappear when two squares meet.
 
 **Common mistake** · Subtracting for all four directions double-counts each shared side.
+
+## Interview check — rectangle perimeter
+
+A 2 by 3 rectangle has six land cells but perimeter 10. Padding it with water keeps the same boundary.
+
+The top and bottom each contribute the width. The other two sides each contribute the height. Water padding checks that a grid edge and a water neighbor count equally.
+
+[Executable checks](PropertyTest.java) are included in the daily test runner.
