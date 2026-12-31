@@ -19,3 +19,11 @@ O(n log(L+2)) time and O(min(n,L+1)) heap space for L ladders.
 ## Common mistake
 
 Return the index before the failed jump. A brick balance of exactly zero still permits that jump.
+
+## Interview check — ladder allocation under scaling
+
+For heights [1,4,5,10], four bricks pay 3 and 1 while a ladder covers 5. Doubling heights and bricks preserves the route.
+
+Every fixed ladder assignment scales its brick cost by the same positive factor. An extra ladder cannot shrink the set of reachable buildings.
+
+[Executable checks](PropertyTest.java) are included in the daily test runner.
