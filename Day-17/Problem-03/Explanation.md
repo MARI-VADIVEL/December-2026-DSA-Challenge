@@ -21,3 +21,11 @@ O(n²) time and O(n) auxiliary space.
 Mention that even a sparse matrix requires scanning a full row per visited city.
 
 **Common mistake** · The diagonal records self-connectivity and does not identify separate provinces.
+
+## Interview check — province bridge counts
+
+Four isolated cities have four provinces. Connecting successive cities reduces the total to three, two and one.
+
+Each new edge joins a new city to an existing component. Closing the final cycle adds no connectivity. This separates counting successful joins from counting edges.
+
+[Executable checks](PropertyTest.java) are included in the daily test runner.
