@@ -19,3 +19,11 @@ For r = min(k,m), O((k+r) log(r+1)) time, O(r) auxiliary space and O(k) output.
 ## Common mistake
 
 Deduplicating value pairs loses distinct index pairs. Comparing sums by subtraction can overflow an int.
+
+## Interview check — pair sums with ties
+
+For [1,2] and [3,4], pair sums are 4,5,5,6. Either pair worth 5 may come second.
+
+Sorting all small Cartesian sums provides a reference independent of heap ordering. Compare the whole selected multiset so ties count with their multiplicity.
+
+[Executable checks](PropertyTest.java) are included in the daily test runner.
