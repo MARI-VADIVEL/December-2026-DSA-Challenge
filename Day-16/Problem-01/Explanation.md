@@ -19,3 +19,11 @@ For n initial elements, O(n log(k+1)) construction, O(log(k+1)) worst-case per a
 ## Common mistake
 
 A set drops duplicates. A max-heap of the retained values exposes the largest instead of rank k.
+
+## Interview check — stream rank translation
+
+With k=2 and values 4,4,1 the second largest is 4. Adding 10 to every value makes it 14.
+
+Translation preserves rank and duplicates. Once the stream contains k elements, extending it cannot lower the kth largest. Both checks apply after every insertion.
+
+[Executable checks](PropertyTest.java) are included in the daily test runner.
