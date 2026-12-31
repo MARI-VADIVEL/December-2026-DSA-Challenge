@@ -19,3 +19,11 @@ O(h+r) time for height h and r matching keys. Outside keys visited lie along the
 ## Common mistake
 
 Both endpoints count. With low equal to high a matching root is enough.
+
+## Interview check — inclusive range sums
+
+With keys 1 through 7, splitting [2,6] into [2,4] and [5,6] gives 9 + 11 = 20.
+
+Disjoint intervals partition the selected keys. Splitting at the same inclusive endpoint twice would count that key twice. Varying tree shape checks that pruning preserves both endpoints.
+
+[Executable checks](PropertyTest.java) are included in the daily test runner.
