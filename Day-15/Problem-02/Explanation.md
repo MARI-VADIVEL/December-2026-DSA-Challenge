@@ -19,3 +19,11 @@ O(h) time and O(1) auxiliary space. A balanced tree gives logarithmic height and
 ## Common mistake
 
 Returning the inserted leaf loses the caller’s handle to the root.
+
+## Interview check — insertion order and key preservation
+
+Inserting 3,1,2 creates a different shape from inserting 1,2,3. Both must read 1,2,3 in order.
+
+Each insertion fills a missing link while preserving earlier keys. A sorted set after each operation provides the expected inorder sequence independently of tree shape.
+
+[Executable checks](PropertyTest.java) are included in the daily test runner.
