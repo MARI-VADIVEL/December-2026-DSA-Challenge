@@ -19,3 +19,11 @@ O(n) time, O(h) auxiliary stack. A valid tree requires checking every key.
 ## Common mistake
 
 Parent-only comparisons miss violations across levels. An int sentinel rejects a legal minimum or maximum int key.
+
+## Interview check — ancestor bounds
+
+Root 8 has left child 3. A right child 9 under 3 satisfies its parent but exceeds the root bound.
+
+The left subtree inherits a strict upper bound of 8. Moving that grandchild from 7 to 8 tests equality, and moving it to 9 tests a clear violation.
+
+[Executable checks](PropertyTest.java) are included in the daily test runner.
