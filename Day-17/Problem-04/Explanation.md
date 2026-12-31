@@ -21,3 +21,11 @@ O(V+E) time and O(V) auxiliary space.
 Explain why changing the starting color of a component cannot repair an odd cycle.
 
 **Common mistake** · A single BFS from vertex zero can miss a triangle elsewhere.
+
+## Interview check — disconnected cycle parity
+
+An isolated vertex followed by a triangle still fails two-coloring. Replacing the triangle with a square succeeds.
+
+Alternating colors along a cycle returns to the initial color exactly after an even number of edges. Starting with an isolated vertex tests whether the traversal restarts in another component.
+
+[Executable checks](PropertyTest.java) are included in the daily test runner.
